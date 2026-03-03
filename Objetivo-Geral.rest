@@ -7,15 +7,18 @@ Saúde em Família
 Problema
 ---------
 
-O cuidado compartilhado da saúde de um familiar, que utilizam medicamentos contínuos costuma ser entre os membros da família, exigindo uma boa organização, para garantir uma correta administração.
+O cuidado compartilhado da saúde de um familiar, que utiliza medicamentos contínuos costuma ser entre os membros da família, exigindo uma boa organização para garantir 
+uma correta administração.
 
-A falta de controle da administração pode comprometer o tratamento, colocar a saúde do paciente em risco, tornando necessária a criação de uma ferramenta que auxilie na organização e no acompanhamento desse processo.
+A falta de controle da administração pode comprometer o tratamento, colocar a saúde 
+do paciente em risco, tornando necessária a criação de uma ferramenta que auxilie na organização e no acompanhamento desse processo.
 
 
 Definição do Problema
 ---------------------
 
-O projeto Saúde em Família vem da necessidade de organizar, facilitar o cuidado compartilhado da saúde de um familiar que depende do uso contínuo ou controlado de medicamentos.
+O projeto Saúde em Família vem da necessidade de organizar, facilitar o cuidado compartilhado da saúde de um familiar que depende do uso contínuo ou controlado 
+de medicamentos.
 
 Observamos que muitas famílias enfrentam dificuldades em:
 
@@ -25,7 +28,7 @@ Observamos que muitas famílias enfrentam dificuldades em:
 - Falta de registro das administrações realizadas
 - Dificuldade em ter noção da evolução do tratamento do paciente
 
-Diante disso, esses problemas podem comprometer o tratamento, colocar a saúde do familiar em risco.
+Diante disso, esses problemas podem comprometer o tratamento e colocar a saúde do familiar em risco.
 
 
 Objetivo Geral
