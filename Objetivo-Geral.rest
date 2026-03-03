@@ -4,7 +4,7 @@ Saúde em Família
 É um sistema de controle de medicamentos para cuidado compartilhado
 
 
-Problema:
+Problema
 ---------
 
 O cuidado compartilhado da saúde de um familiar, que utilizam medicamentos contínuos costuma ser entre os membros da família, exigindo uma boa organização, para garantir uma correta administração.
