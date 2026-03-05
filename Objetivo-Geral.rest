@@ -27,6 +27,8 @@ Observamos que muitas famílias enfrentam dificuldades em:
 - Falta de comunicação entre os cuidadores
 - Falta de registro das administrações realizadas
 - Dificuldade em ter noção da evolução do tratamento do paciente
+- Adicionar os novos medicamentos receitados
+- Remover outros medicamentos não usados mais
 
 Diante disso, esses problemas podem comprometer o tratamento e colocar a saúde do familiar em risco.
 
