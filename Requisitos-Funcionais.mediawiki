@@ -13,12 +13,9 @@ Descrição (ênfase no sistema):
 O sistema deve permitir o cadastro de um paciente para que o controle de medicamentos e o histórico de administrações sejam vinculados a esse paciente.
 
 Critério de aceitação (Gherkin):
-Cenário: Cadastro de paciente com sucesso
-Dado que o cuidador está na tela de cadastro de paciente
-Quando ele preenche os dados obrigatórios do paciente
-E confirma o cadastro
-Então o sistema deve salvar o paciente
-E exibir uma mensagem de sucesso
+
+Cenário: Cadastro de paciente com sucesso dado que o cuidador está na tela de cadastro de paciente quando ele preenche os dados obrigatórios do paciente
+e confirma o cadastro então o sistema deve salvar o paciente e exibir uma mensagem de sucesso
 ------------------------------------------------------
 RF2 — Cadastrar cuidador e associar ao paciente
 
