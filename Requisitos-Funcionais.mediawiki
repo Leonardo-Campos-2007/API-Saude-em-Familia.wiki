@@ -36,17 +36,16 @@ Quando o cuidador adiciona um familiar como cuidador do paciente
 Então o sistema deve associar o cuidador ao paciente
 E permitir que ele acesse as informações do paciente
 --------------------------------------------------------
-RF3 — Cadastrar medicamento do paciente com dose e horários
-
+RF3 — Cadastrar medicamento com validação de dados e controle de duplicidade
 Classificação: Funcional
 Prioridade: Alta
-Referência: HdU1; RdN3
+Referência: HdU1; RdN3.
 
 HdU1: Maria registra os medicamentos com dosagens e horários.
 RdN3: Medicamento deve possuir dose e horários definidos.
 
-Descrição (ênfase no sistema):
-O sistema deve permitir o cadastro de medicamentos vinculados ao paciente, registrando dose, frequência e horários de administração.
+Descrição:
+O sistema deve permitir o cadastro de medicamentos vinculados ao paciente, registrando dose, frequência e horários de administração, com validações para evitar duplicidade e garantir a integridade dos dados.
 
 Critério de aceitação (Gherkin):
 Cenário: Cadastro de medicamento com horários definidos
@@ -55,17 +54,16 @@ Quando o cuidador cadastra um medicamento com dose e horários
 Então o sistema deve salvar o medicamento vinculado ao paciente
 E exibir o medicamento na lista do paciente
 ----------------------------------------------------------------
-RF4 — Enviar lembretes automáticos de horários
-
+RF4 — Registrar administração de medicamento com controle de horário e impedir duplicidade
 Classificação: Funcional
 Prioridade: Alta
-Referência: HdU1; RdN4
+Referência: HdU1; RdN4.
 
-HdU1: O sistema envia lembretes automáticos.
-RdN4: O sistema deve alertar os cuidadores sobre horários programados.
+HdU1: permite registrar cada administração realizada.
+RdN4: O sistema deve manter um histórico de administrações.
 
-Descrição (ênfase no sistema):
-O sistema deve gerar e enviar lembretes automáticos aos cuidadores associados ao paciente nos horários configurados para cada medicamento.
+Descrição:
+O sistema deve permitir o registro da administração do medicamento pelos cuidadores, validando o horário dentro de uma janela de tolerância e impedindo múltiplos registros para o mesmo horário.
 
 Critério de aceitação (Gherkin):
 Cenário: Lembrete enviado no horário do medicamento
