@@ -2,9 +2,9 @@
 
 # Índice pretendido para os atributos de qualidade relevantes
 
-## Identificação dos atributos relevantes para o projeto, com uma breve justificativa
+## Identificação dos atributos relevantes para o projeto
 
-## Definição de metas quantitativas ou critérios mensuráveis para cada atributo.
+## Definição de metas quantitativas e critérios mensuráveis para cada atributo.
 
 # Metodologia para validação do índice obtido
 
