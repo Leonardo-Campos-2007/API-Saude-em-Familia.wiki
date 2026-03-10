@@ -59,3 +59,19 @@ Por que é importante:
 ## Ferramentas ou procedimentos de medição.
 
 ## Métodos de medição e validação no mundo profissional
+
+
+
+Eficiência de Desempenho
+
+Refere-se ao tempo de resposta do sistema e ao uso de recursos.
+
+Medição:
+Em projetos profissionais poderiam ser realizados testes de desempenho e testes de carga, simulando vários usuários acessando o sistema ao mesmo tempo.
+
+Segurança
+
+A segurança garante que as informações do sistema sejam protegidas contra acessos indevidos.
+
+Medição:
+Em um ambiente profissional poderiam ser utilizados testes de segurança e análise de vulnerabilidades para identificar possíveis falhas.
