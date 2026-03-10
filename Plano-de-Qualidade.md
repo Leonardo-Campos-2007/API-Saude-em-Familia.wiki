@@ -60,7 +60,38 @@ Por que é importante:
 
 ## Métodos de medição e validação no mundo profissional
 
+Adequação Funcional
 
+Refere-se à capacidade do sistema de realizar corretamente suas funções.
+
+No sistema Saúde em Família, isso inclui:
+
+Cadastro de pacientes
+
+Cadastro de medicamentos
+
+Registro de horários e doses
+
+Histórico de administração de medicamentos
+
+Medição:
+Em um projeto real seriam realizados testes funcionais e testes de aceitação para verificar se todas as funcionalidades funcionam corretamente.
+
+Confiabilidade
+
+A confiabilidade garante que o sistema funcione corretamente e sem falhas.
+
+Medição:
+Em um ambiente profissional poderiam ser feitos testes de estabilidade e monitoramento de erros para verificar se o sistema funciona de forma consistente.
+
+Usabilidade
+
+A usabilidade está relacionada à facilidade de uso do sistema.
+
+Como o sistema será utilizado por familiares e cuidadores, a interface precisa ser simples e intuitiva.
+
+Medição:
+Em um cenário real poderiam ser feitos testes com usuários, analisando se eles conseguem utilizar o sistema facilmente.
 
 Eficiência de Desempenho
 
