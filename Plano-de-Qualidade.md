@@ -103,7 +103,37 @@ Critérios mensuráveis:
  *  Zero warnings em linters e code analysis.
 
 
-## Descrição das métricas utilizadas.
+## Metodologia para Validação do Índice Obtido.
+
+Para garantir que as metas de qualidade definidas sejam efetivamente cumpridas, é fundamental estabelecer uma metodologia clara para medir, coletar e validar os resultados. A validação do índice de qualidade será um processo contínuo, composto pela descrição das métricas e pelas ferramentas ou procedimentos de medição.
+
+**Descrição das Métricas Utilizadas**
+
+Para avaliar os atributos de qualidade do sistema, serão utilizadas as seguintes métricas:
+
+**Confiabilidade (Reliability)**
+
+- **Disponibilidade do sistema (Uptime):** Calcula percentual de tempo em que a API permanece disponível para uso. O cálculo é: (Tempo Total do Mês - Tempo de Indisponibilidade) / Tempo Total do Mês * 100.
+- **Taxa de sucesso das requisições:** Mede a proporção de requisições processadas corretamente em relação ao total de requisições recebidas.
+- **Integridade dos dados:** Verificação da persistência correta dos registros de medicamentos no banco de dados.
+
+**Segurança (Security)**
+
+- **Taxa de autenticação válida:** Percentual de requisições que utilizam autenticação adequada.
+- **Eficácia do bloqueio:** Quantidade de acessos não autorizados detectados e bloqueados pelo sistema. É calculado pela quantidade de tentativas de acesso a recursos sem token válido ou com permissões insuficientes que resultaram em um status de falhas no sistema.
+- **Força da criptografia:** Verificação da versão do TLS suportada pelo servidor e se o certificado SSL é válido e não expirado.
+
+**Usabilidade (Usability)**
+
+- **Tempo médio de resposta da API:** Tempo que a API leva para responder às requisições.
+- **Taxa de sucesso do usuário:** Percentual de usuários que conseguem realizar operações corretamente na primeira tentativa.
+- **Clareza das mensagens de erro:** Avaliação qualitativa e quantitativa das mensagens de erro retornadas pela API, apresentadas aos usuários, de forma compreensível e permitindo que o desenvolvedor/cliente corrija a ação.
+
+**Manutenibilidade (Maintainability)**
+
+- **Cobertura de testes:** Percentual de linhas de código, branches ou funções que são executadas durante a suíte de testes automatizados.
+- **Complexidade ciclomática:** Medida da complexidade lógica das funções e métodos do sistema.
+- **Dívida técnica:** Métrica agregada que considera code smells, duplicação e problemas de estilo.
 
 ## Ferramentas ou procedimentos de medição.
 
