@@ -50,8 +50,57 @@ Por que é importante:
 * Pode ser necessário adicionar novos tipos de medicamentos ou tratamentos.
 
 ## Definição de metas quantitativas e critérios mensuráveis para cada atributo.
+ 
+**1. Confiabilidade (Reliability)**
 
+Metas quantitativas:
+   
+ *  Disponibilidade: 99.9% de uptime mensal (máximo de 43 minutos de indisponibilidade por mês.
+ *  Taxa de sucesso: 99.5% das requisições devem ser completadas com sucesso.
+ *  Precisão de registro: 100% dos registros de medicamentos devem ser persistentes (zero perda de dados).
 
+Critérios mensuráveis:
+
+ *  Monitoramento contínuo de logs para detectar falhas de registro.
+ *  Testes automatizados de integridade de dados diariamente.
+ *  Backup automático a cada 6 horas;
+
+**2. Segurança (Security)**
+
+Metas quantitativas:
+
+ *  Autenticação: 100% das requisições à API devem ser autenticadas.
+ *  Criptografia: 100% do tráfego deve utilizar HTTPS/TLS 1.3.
+ *  Taxa de bloqueio: 100% das tentativas de acesso não autorizado devem ser bloqueadas.
+
+Critérios mensuráveis:
+
+ *  Testes de penetração trimestrais com 0 vulnerabilidades críticas.
+ *  Logs de auditoria para todas as operações com dados sensíveis.
+
+**3. Usabilidade (Usability)**
+
+Metas quantitativas:
+
+ *  Tempo de resposta: 95% das requisições devem responder em ≤ 300ms.
+ *  Taxa de erros amigáveis: 100% das mensagens de erro devem ser claras e acionáveis.
+
+Critérios mensuráveis:
+
+ *  Testes com usuários reais atingindo ≥ 90% de sucesso na primeira tentativa.
+ *  Documentação com exemplos práticos para todos os endpoints.
+
+**4. Manutenibilidade (Maintainability)**
+
+Metas quantitativas:
+
+ *  Cobertura de testes: ≥ 85% de cobertura de código.
+ *  Complexidade ciclomática: ≤ 10 por função/método.
+
+Critérios mensuráveis:
+
+ *  Documentação de arquitetura atualizada a cada sprint.
+ *  Zero warnings em linters e code analysis.
 
 
 ## Descrição das métricas utilizadas.
