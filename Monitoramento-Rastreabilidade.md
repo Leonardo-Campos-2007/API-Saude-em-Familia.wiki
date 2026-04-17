@@ -36,3 +36,5 @@ I: Implementado
 A: Aprovado
 R: Reprovado
 -: Não se aplica 
+
+# Leonardo Gomes Campos:
