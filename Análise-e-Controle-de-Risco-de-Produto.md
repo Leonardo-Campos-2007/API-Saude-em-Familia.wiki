@@ -6,7 +6,7 @@ Página: Análise e Controle de Risco de Produto
  * Introdução
 
 A análise FMEA (Failure Mode and Effects Analysis) tem como objetivo identificar possíveis modos de falha do produto, avaliando seus efeitos, causas e riscos associados.
-A análise foi aplicada ao sistema LEOOSChat, considerando apenas falhas de produto, desconsiderando aspectos de processo, gestão ou operação.
+A análise foi aplicada considerando apenas falhas de produto, desconsiderando aspectos de processo, gestão ou operação.
 
 Tabela FMEA
 | ID | Função               | Modo de Falha              | Efeito                              | Causa                                      | S  | O  | D  | RPN | Ação                               |
