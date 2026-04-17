@@ -39,52 +39,52 @@ R: Reprovado
 
 # Leonardo Gomes Campos:
 
-5 Testes de Aceite
+Testes de Aceite (T)
 
-TA01 — Cadastrar paciente com sucesso
-Dado que o usuário esteja autenticado
-Quando preencher os dados do paciente corretamente e confirmar
-Então o paciente deve ser salvo e exibido na lista.
+T1 – Cadastro de paciente
+Verifica se é possível cadastrar paciente com dados obrigatórios corretamente.
 
-TA02 — Cadastrar medicamento com sucesso
-Dado que exista um paciente cadastrado
-Quando informar nome, dosagem, frequência e horários do medicamento
-Então o medicamento deve ser registrado corretamente.
+T2 – Cadastro de medicamento
+Verifica se o sistema permite cadastrar medicamento com nome, dose, frequência e horário.
 
-TA03 — Registrar administração realizada
-Dado que exista um medicamento ativo para o paciente
-Quando o cuidador marcar a medicação como administrada
-Então o sistema deve salvar data, horário e responsável.
+T3 – Registro de administração
+Verifica se o cuidador consegue registrar que administrou o medicamento.
 
-TA04 — Consultar histórico de administrações
-Dado que existam registros salvos
-Quando o usuário acessar o histórico
-Então o sistema deve listar as administrações realizadas.
+T4 – Consulta de histórico
+Verifica se o sistema exibe corretamente o histórico de medicações.
 
-TA05 — Receber lembrete no horário correto
-Dado que exista um medicamento com horário programado
-Quando o horário configurado for atingido
-Então o sistema deve enviar a notificação de lembrete.
+T5 – Notificação de lembrete
+Verifica se o sistema envia lembrete no horário correto (±5s).
 
-5 Testes de Controle de Falha
+Testes de Controle de Falha (TF)
 
-TF01 — Cadastro de paciente com campo obrigatório vazio
-Dado que o usuário tente salvar um paciente sem preencher um campo obrigatório
-Então o sistema deve impedir o cadastro e exibir mensagem de erro.
+TF1 – Falha de persistência de dados
+Simula falha ao salvar medicação (queda de banco).
 
-TF02 — Cadastro de medicamento com dosagem inválida
-Dado que o usuário informe uma dosagem incorreta ou vazia
-Então o sistema deve rejeitar o registro e alertar o erro.
+TF2 – Acesso não autorizado
+Tenta acessar dados sem autenticação.
 
-TF03 — Registro de administração duplicado
-Dado que um medicamento já tenha sido marcado como administrado no mesmo horário
-Quando o usuário tentar registrar novamente
-Então o sistema deve bloquear a duplicidade.
+TF3 – Notificação atrasada
+Simula atraso no envio de lembrete.
 
-TF04 — Acesso sem autorização
-Dado que um usuário não autenticado tente acessar dados do paciente
-Então o sistema deve negar o acesso.
+TF4 – Duplicidade de dose
+Simula dois cuidadores registrando o mesmo medicamento ao mesmo tempo.
 
-TF05 — Falha no envio de notificação
-Dado que o sistema não consiga enviar o lembrete no horário previsto
-Então a falha deve ser registrada em log e o usuário deve ser informado.
+TF5 – Erro de input (dosagem inválida)
+Insere valores inválidos (ex: dose negativa ou texto).
+
+📌 Requisitos (R)
+R1: Cadastro de paciente
+R2: Cadastro de medicamento
+R3: Registro de administração
+R4: Consulta de histórico
+R5: Notificação de lembrete
+🚨 Modos de Falha (F)
+F1: Perda de dados
+F2: Acesso indevido
+F3: Atraso de notificação
+F4: Duplicidade de registro
+F5: Entrada inválida
+
+<img width="486" height="299" alt="{6BA54999-078D-4A35-BE1B-592AF72450AE}" src="https://github.com/user-attachments/assets/842d2157-27df-447b-ac8a-1fcf2d5669e6" />
+
