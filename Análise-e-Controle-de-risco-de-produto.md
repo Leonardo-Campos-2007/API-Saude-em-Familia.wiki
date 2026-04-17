@@ -1,7 +1,3 @@
-# Leonardo Gomes Campos:
-
-
-# Henrique Filizola Salmito Ramo:
 Página: Análise e Controle de Risco de Produto
  * Introdução
 
