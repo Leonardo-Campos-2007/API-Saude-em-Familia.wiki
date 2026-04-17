@@ -1,57 +1,46 @@
-Página: Análise e Controle de Risco de Produto
- * Introdução
+# Tabela FMEA – Sistema Saúde em Família
 
-A análise FMEA (Failure Mode and Effects Analysis) tem como objetivo identificar possíveis modos de falha do produto, avaliando seus efeitos, causas e riscos associados.
-A análise foi aplicada ao sistema LEOOSChat, considerando apenas falhas de produto, desconsiderando aspectos de processo, gestão ou operação.
+| Função | Modo de Falha | Efeito | Causa | S (Severidade) | O (Ocorrência) | D (Detecção) | RPN (S×O×D) | Ação |
+|--------|--------------|--------|-------|----------------|----------------|--------------|--------------|------|
+| Registro de medicação | F1 – Perda de dados | Histórico inconsistente | Falha no banco / API | 10 | 3 | 3 | 90 | Backup automático + retry |
+| Controle de acesso | F2 – Acesso indevido | Vazamento de dados | Falha de autenticação | 10 | 2 | 2 | 40 | JWT + validação de permissões |
+| Notificação | F3 – Atraso de notificação | Medicação fora do horário | Problema em fila/serviço | 9 | 4 | 4 | 144 | Monitoramento + fila resiliente |
+| Registro de dose | F4 – Duplicidade | Superdosagem | Concorrência de usuários | 10 | 3 | 5 | 150 | Lock/transação + idempotência |
+| Entrada de dados | F5 – Entrada inválida | Dose incorreta | Falta de validação | 9 | 5 | 3 | 135 | Validação backend + frontend |
 
-Tabela FMEA
-| ID | Função               | Modo de Falha              | Efeito                              | Causa                                      | S  | O  | D  | RPN | Ação                               |
-|----|----------------------|----------------------------|-------------------------------------|--------------------------------------------|----|----|----|-----|------------------------------------|
-| F1 | Envio de mensagem    | Mensagem não é enviada     | Falha na comunicação                | Erro na requisição ou conexão              | 9  | 6  | 5  | 270 | Teste de envio com falha de rede   |
-| F2 | Recebimento          | Mensagem não aparece       | Comunicação incompleta              | Falha na atualização em tempo real         | 9  | 7  | 5  | 315 | Teste de sincronização             |
-| F3 | Persistência         | Mensagem não é salva       | Perda de histórico                  | Erro no banco de dados                     | 10 | 5  | 5  | 250 | Teste de persistência              |
-| F4 | Interface            | Mensagens fora de ordem    | Dificuldade de entendimento         | Erro na ordenação (timestamp)              | 7  | 6  | 6  | 252 | Teste de ordenação                 |
-| F5 | Autenticação         | Falha no login/acesso      | Usuário não acessa / risco segurança| Falha na validação de credenciais          | 10 | 4  | 7  | 280 | Teste de autenticação
+---
 
-* Matriz FMEA (Severidade × Ocorrência)
+## Escala utilizada
+- **Severidade (S):** 1 (baixo impacto) → 10 (crítico)
+- **Ocorrência (O):** 1 (raro) → 10 (frequente)
+- **Detecção (D):** 1 (fácil detectar) → 10 (difícil detectar)
+- **RPN:** S × O × D
 
-Classificação dos riscos:
+---
 
-Alto risco: RPN ≥ 250
-Médio risco: 150 ≤ RPN < 250
-Baixo risco: RPN < 150
+# Matriz FMEA (Severidade × Ocorrência)
 
-Distribuição dos riscos:
+Representação dos riscos:
 
-Alto risco:
-F2 (315)
-F5 (280)
-F1 (270)
-F4 (252)
-F3 (250)
-* Página: Controle de Risco
-* Ações de Controle Baseadas em Teste
-TF1 – Teste de envio de mensagem
+| Severidade \ Ocorrência | 1-2 (Baixa) | 3-4 (Média) | 5+ (Alta) |
+|------------------------|------------|------------|-----------|
+| **9-10 (Crítica)** | F2 | F1, F3, F4 | F5 |
+| **7-8 (Alta)** | - | - | - |
+| **1-6 (Baixa)** | - | - | - |
 
-Descrição: Validar envio de mensagens com e sem conexão estável
-Modo de falha: F1
+---
 
-TF2 – Teste de recebimento em tempo real
+## Interpretação
+- **F4 (Duplicidade)** → Maior risco (RPN 150) 🔴  
+- **F3 (Atraso)** e **F5 (Entrada inválida)** → Alto risco 🟠  
+- **F1 (Perda de dados)** → Médio-alto 🟡  
+- **F2 (Segurança)** → Controlado, mas crítico ⚠️  
 
-Descrição: Verificar se mensagens aparecem imediatamente para outro usuário
-Modo de falha: F2
+---
 
-TF3 – Teste de persistência
-
-Descrição: Enviar mensagem e recarregar o sistema para validar armazenamento
-Modo de falha: F3
-
-TF4 – Teste de ordenação
-
-Descrição: Validar ordem correta das mensagens no chat
-Modo de falha: F4
-
-TF5 – Teste de autenticação
-
-Descrição: Testar login válido, inválido e acesso sem autenticação
-Modo de falha: F5
+## Prioridades de ação
+1. Implementar controle de concorrência (F4)
+2. Garantir precisão de notificações (F3)
+3. Reforçar validação de dados (F5)
+4. Melhorar resiliência de persistência (F1)
+5. Manter segurança robusta (F2)
