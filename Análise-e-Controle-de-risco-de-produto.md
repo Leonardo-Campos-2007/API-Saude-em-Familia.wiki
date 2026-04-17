@@ -1,3 +1,7 @@
+# Introdução
+
+A análise FMEA (Failure Mode and Effects Analysis) tem como objetivo identificar possíveis modos de falha do sistema Saúde em Família, avaliando seus efeitos, causas e riscos associados. E a análise considera exclusivamente falhas do produto, desconsiderando aspectos de processo, gestão ou operação. Os modos de falha foram levantados com base nas funções críticas do sistema: registro de medicação, controle de acesso, notificação, registro de dose e entrada de dados.
+
 # Tabela FMEA – Sistema Saúde em Família
 
 | Função | Modo de Falha | Efeito | Causa | S (Severidade) | O (Ocorrência) | D (Detecção) | RPN (S×O×D) | Ação |
