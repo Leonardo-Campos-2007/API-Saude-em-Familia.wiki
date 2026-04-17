@@ -1,15 +1,40 @@
 # Leonardo Gomes Campos:
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Ação de controle | Descrição sucinta do teste | Modo de falha controlado
--- | -- | --
-AC1 – Validação de persistência | Cadastrar uma medicação e verificar se o registro permanece salvo mesmo após atualizar a página ou reiniciar a sessão. | F1 – Perda de dados
-AC2 – Teste de autenticação e permissão | Tentar acessar dados do paciente sem login ou com perfil sem autorização, confirmando bloqueio do acesso. | F2 – Acesso indevido
-AC3 – Teste de envio de lembrete no horário correto | Verificar se a notificação é enviada no horário programado, com tolerância máxima de ± 5 segundos. | F3 – Atraso de notificação
-AC4 – Teste de duplicidade de registro | Simular dois cuidadores registrando a mesma dose ao mesmo tempo e verificar se o sistema impede duplicação. | F4 – Duplicidade de registro
-AC5 – Teste de validação de entrada | Tentar cadastrar dosagem inválida, como valor negativo ou texto, e confirmar que o sistema rejeita o envio. | F5 – Entrada inválida
+# Ações de Controle Baseadas em Teste
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+## AC1 – Validação de Persistência
+- **Descrição sucinta do teste:**  
+Cadastrar uma medicação e verificar se o registro permanece salvo mesmo após atualização da página ou reinício da sessão.
+- **Modo de falha controlado:**  
+F1 – Perda de dados
+
+---
+
+## AC2 – Teste de Autenticação e Permissão
+- **Descrição sucinta do teste:**  
+Tentar acessar dados do paciente sem login ou com permissões insuficientes, garantindo que o acesso seja bloqueado.
+- **Modo de falha controlado:**  
+F2 – Acesso indevido
+
+---
+
+## AC3 – Teste de Envio de Lembrete
+- **Descrição sucinta do teste:**  
+Verificar se a notificação é enviada no horário programado com tolerância de ± 5 segundos.
+- **Modo de falha controlado:**  
+F3 – Atraso de notificação
+
+---
+
+## AC4 – Teste de Duplicidade de Registro
+- **Descrição sucinta do teste:**  
+Simular dois cuidadores registrando a mesma medicação simultaneamente e validar que o sistema evita duplicação.
+- **Modo de falha controlado:**  
+F4 – Duplicidade de registro
+
+---
+
+## AC5 – Teste de Validação de Entrada
+- **Descrição sucinta do teste:**  
+Inserir valores inválidos (ex: dosagem negativa ou texto) e verificar se o sistema impede o cadastro.
+- **Modo de falha controlado:**  
+F5 – Entrada inválida
