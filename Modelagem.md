@@ -1,8 +1,8 @@
 # Henrique Filizola Salmito Ramos 
 
-## Casos de Teste
+ Casos de Teste
 
-### Partição de Equivalência
+Partição de Equivalência
 
 **ID do Teste:** CT1  
 **Tipo:** Aceite  
@@ -39,7 +39,7 @@
 
 ---
 
-### Valor de Borda
+ Valor de Borda
 
 **ID do Teste:** CT3  
 **Tipo:** Controle de Falha  
@@ -76,7 +76,7 @@
 
 ---
 
-### Tabela de Decisão
+Tabela de Decisão
 
 | Conexão | Mensagem válida | Resultado |
 |--------|----------------|----------|
