@@ -35,4 +35,4 @@ C: Em construção
 I: Implementado
 A: Aprovado
 R: Reprovado
--: Não se aplica
+-: Não se aplica 
