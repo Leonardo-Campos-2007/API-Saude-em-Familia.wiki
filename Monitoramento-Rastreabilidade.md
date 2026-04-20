@@ -38,18 +38,5 @@ Simula dois cuidadores registrando o mesmo medicamento ao mesmo tempo.
 TF5 – Erro de input (dosagem inválida)
 Insere valores inválidos (ex: dose negativa ou texto).
 
-Requisitos (R)
-R1: Cadastro de paciente
-R2: Cadastro de medicamento
-R3: Registro de administração
-R4: Consulta de histórico
-R5: Notificação de lembrete
-Modos de Falha (F)
-F1: Perda de dados
-F2: Acesso indevido
-F3: Atraso de notificação
-F4: Duplicidade de registro
-F5: Entrada inválida
 
-<img width="486" height="299" alt="{6BA54999-078D-4A35-BE1B-592AF72450AE}" src="https://github.com/user-attachments/assets/842d2157-27df-447b-ac8a-1fcf2d5669e6" />
 
