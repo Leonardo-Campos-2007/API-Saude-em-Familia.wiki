@@ -39,7 +39,6 @@ Inserir valores inválidos (ex: dosagem negativa ou texto) e verificar se o sist
 - **Modo de falha controlado:**  
 F5 – Entrada inválida
 
-# Ações de Controle Baseadas em Teste
 
 ## AC6 – Teste de Paridade de Notificação
 - **Descrição sucinta do teste:**  
