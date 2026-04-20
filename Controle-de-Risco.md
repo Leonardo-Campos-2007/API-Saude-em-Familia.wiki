@@ -1,4 +1,4 @@
-# Leonardo Gomes Campos:
+
 # Ações de Controle Baseadas em Teste
 
 ## AC1 – Validação de Persistência
