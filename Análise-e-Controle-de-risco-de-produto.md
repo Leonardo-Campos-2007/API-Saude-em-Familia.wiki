@@ -4,13 +4,13 @@ A análise FMEA (Failure Mode and Effects Analysis) tem como objetivo identifica
 
 # Tabela FMEA – Sistema Saúde em Família
 
-| Função | Modo de Falha | Efeito | Causa | S (Severidade) | O (Ocorrência) | D (Detecção) | RPN (S×O×D) | Ação |
+| Função | Modo de Falha | Efeito | Causa | S (Severidade) | O (Ocorrência) | D (Detecção) | RPN (S×O×D) | Ação de Controle (Testes de produto) |
 |--------|--------------|--------|-------|----------------|----------------|--------------|--------------|------|
-| Registro de medicação | F1 – Perda de dados | Histórico inconsistente | Falha no banco / API | 10 | 3 | 3 | 90 | Backup automático + retry |
-| Controle de acesso | F2 – Acesso indevido | Vazamento de dados | Falha de autenticação | 10 | 2 | 2 | 40 | JWT + validação de permissões |
-| Notificação | F3 – Atraso de notificação | Medicação fora do horário | Problema em fila/serviço | 9 | 4 | 4 | 144 | Monitoramento + fila resiliente |
-| Registro de dose | F4 – Duplicidade | Superdosagem | Concorrência de usuários | 10 | 3 | 5 | 150 | Lock/transação + idempotência |
-| Entrada de dados | F5 – Entrada inválida | Dose incorreta | Falta de validação | 9 | 5 | 3 | 135 | Validação backend + frontend |
+| Registro de medicação | F1 – Perda de dados | Histórico inconsistente | Falha no banco / API | 10 | 3 | 3 | 90 | Teste de Volume e Persistência: Validar integridade dos dados após quedas simuladas de conexão.|
+| Controle de acesso | F2 – Acesso indevido | Vazamento de dados | Falha de autenticação | 10 | 2 | 2 | 40 | Particionamento de Equivalência: Testar acessos com diferentes perfis (Admin, Médico, Paciente, Visitante). |
+| Notificação | F3 – Atraso de notificação | Medicação fora do horário | Problema em fila/serviço | 9 | 4 | 4 | 144 |Tabela de Decisão: Validar disparo de alertas considerando diferentes fusos horários e estados da fila. |
+| Registro de dose | F4 – Duplicidade | Superdosagem | Concorrência de usuários | 10 | 3 | 5 | 150 | Teste de Concorrência: Simular múltiplos registros simultâneos para o mesmo paciente/horário.|
+| Entrada de dados | F5 – Entrada inválida | Dose incorreta | Falta de validação | 9 | 5 | 3 | 135 | BVA2 e EP: Testar limites (0.1mg, 500mg) e partições de valores (negativos, letras, símbolos). |
 
 ---
 
