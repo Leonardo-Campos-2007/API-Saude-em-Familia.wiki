@@ -1,4 +1,7 @@
 Análise de Valor de Borda
+
+PAULO
+
 CT-BV-09
 ID do Teste: CT-BV-09
 
@@ -30,7 +33,7 @@ Resultado Esperado
 O sistema deve permitir as 4 doses, mas bloquear a 5ª, emitindo um alerta de risco de toxicidade.
 
 Modo de Falha Relacionado: F32 – Sobredosagem por falta de trava em remédios SOS.
-
+----------------------------------------------------------------------------------------
 CT-BV-10
 ID do Teste: CT-BV-10
 
@@ -58,7 +61,7 @@ Resultado Esperado
 O app não deve travar; deve avisar que o espaço é insuficiente para garantir a persistência segura dos dados.
 
 Modo de Falha Relacionado: F15 – Histórico corrompido por falta de espaço.
-
+-------------------------------------------------------------------
 CT-BV-11
 ID do Teste: CT-BV-11
 
@@ -88,6 +91,7 @@ Resultado Esperado
 O sistema deve aceitar as idades sem causar erro de cálculo nos algoritmos de dosagem baseados em idade/peso.
 
 Modo de Falha Relacionado: F11 – Erro de cálculo por parâmetro de idade extremo.
+------------------------------------------------------------------------------------------
 CT-BV-14
 ID do Teste: CT-BV-14
 
@@ -119,7 +123,7 @@ Resultado Esperado
 O sistema deve processar os 50 registros sem lentidão e impedir o 51º, orientando o usuário a remover tratamentos antigos.
 
 Modo de Falha Relacionado: F27 – Latência alta ou crash por excesso de dados.
-
+----------------------------------------------------------
 CT-BV-15
 ID do Teste: CT-BV-15
 
@@ -152,34 +156,4 @@ O sistema deve aceitar o intervalo de 1h, mas bloquear o valor zero, impedindo a
 
 Modo de Falha Relacionado: F32 – Sobredosagem por erro de lógica de intervalo.
 
-CT-BV-16
-ID do Teste: CT-BV-16
 
-Tipo: Controle de Falha
-
-Técnica: Valor de Borda
-
-Descrição
-Validar o comportamento do histórico semanal no limite de transição de meses (ex: do dia 31 para o dia 01).
-
-Pré-condição
-Calendário do sistema no último dia do mês corrente.
-
-Entrada
-
-Registro de dose no dia 31.
-
-Consulta ao relatório semanal no dia 01 do mês seguinte.
-
-Passos
-
-Registrar a ingestão de todos os medicamentos no último dia do mês.
-
-Avançar a data do sistema para o dia 01.
-
-Acessar o gráfico de adesão da "última semana".
-
-Resultado Esperado
-O relatório deve exibir corretamente os dados do mês anterior de forma contínua, sem "buracos" ou perda de informações na transição.
-
-Modo de Falha Relacionado: F15 – Histórico corrompido ou incompleto.
