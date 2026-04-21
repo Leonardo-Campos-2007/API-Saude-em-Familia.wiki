@@ -1,8 +1,4 @@
-# # Leonardo:
-
-# Casos de Teste – Técnicas de Projeto
-
----
+# Leonardo:
 
 # ✅ Partição de Equivalência
 
