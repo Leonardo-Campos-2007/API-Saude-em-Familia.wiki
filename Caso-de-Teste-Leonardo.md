@@ -1,6 +1,6 @@
 # Leonardo:
 
-# ✅ Partição de Equivalência
+#  Partição de Equivalência
 
 ## 🧪 CT-PE-01
 * **ID do Teste:** CT-PE-01  
@@ -29,7 +29,7 @@ Cada notificação deve exibir corretamente o nome correspondente ao ID do medic
 
 ---
 
-## 🧪 CT-PE-02
+##  CT-PE-02
 * **ID do Teste:** CT-PE-02  
 * **Tipo:** Controle de Falha  
 * **Técnica:** Partição de Equivalência  
@@ -59,9 +59,9 @@ Base de dados contém interações medicamentosas cadastradas.
 
 ---
 
-# 🔹 Análise de Valor de Borda
+#  Análise de Valor de Borda
 
-## 🔎 CT-BV-01
+##  CT-BV-01
 * **ID do Teste:** CT-BV-01  
 * **Tipo:** Controle de Falha  
 * **Técnica:** Valor de Borda  
@@ -89,7 +89,7 @@ A interface deve permanecer legível e funcional, sem quebras de layout, em ambo
 
 ---
 
-## 🔎 CT-BV-02
+##  CT-BV-02
 * **ID do Teste:** CT-BV-02  
 * **Tipo:** Controle de Falha  
 * **Técnica:** Valor de Borda  
@@ -117,9 +117,9 @@ Os dados devem ser armazenados localmente e sincronizados corretamente após a r
 
 ---
 
-# 🔹 Tabela de Decisão
+#  Tabela de Decisão
 
-## 📊 CT-TD-01
+##  CT-TD-01
 * **ID do Teste:** CT-TD-01  
 * **Tipo:** Controle de Falha  
 * **Técnica:** Tabela de Decisão  
@@ -150,7 +150,7 @@ O sistema deve cumprir corretamente cada regra definida para os cenários aprese
 
 ---
 
-## 📊 CT-TD-02
+##  CT-TD-02
 * **ID do Teste:** CT-TD-02  
 * **Tipo:** Controle de Falha  
 * **Técnica:** Tabela de Decisão  
