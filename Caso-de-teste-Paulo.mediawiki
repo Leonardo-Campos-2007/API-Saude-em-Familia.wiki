@@ -1,0 +1,185 @@
+Análise de Valor de Borda
+CT-BV-09
+ID do Teste: CT-BV-09
+
+Tipo: Controle de Falha
+
+Técnica: Valor de Borda
+
+Descrição
+Validar o limite de agendamento para medicamentos de uso "SOS" (conforme necessário) em um período de 24h.
+
+Pré-condição
+Medicamento cadastrado com limite máximo de 4 doses diárias.
+
+Entrada
+
+Registro de 4 doses (Limite).
+
+Tentativa de registro da 5ª dose (Excesso).
+
+Passos
+
+Registrar 4 ingestões de um medicamento "SOS" ao longo do dia.
+
+Tentar registrar a 5ª ingestão.
+
+Verificar a mensagem de bloqueio do sistema.
+
+Resultado Esperado
+O sistema deve permitir as 4 doses, mas bloquear a 5ª, emitindo um alerta de risco de toxicidade.
+
+Modo de Falha Relacionado: F32 – Sobredosagem por falta de trava em remédios SOS.
+
+CT-BV-10
+ID do Teste: CT-BV-10
+
+Tipo: Controle de Falha
+
+Técnica: Valor de Borda
+
+Descrição
+Testar a estabilidade do sistema com o armazenamento de dados (armazenamento interno) no limite.
+
+Pré-condição
+Dispositivo com menos de 50MB de espaço livre.
+
+Entrada
+
+Tentativa de salvar um novo cronograma semanal complexo.
+
+Passos
+
+Preencher todos os dados de um novo tratamento (7 dias, múltiplos horários).
+
+Tentar salvar a configuração com o disco quase cheio.
+
+Resultado Esperado
+O app não deve travar; deve avisar que o espaço é insuficiente para garantir a persistência segura dos dados.
+
+Modo de Falha Relacionado: F15 – Histórico corrompido por falta de espaço.
+
+CT-BV-11
+ID do Teste: CT-BV-11
+
+Tipo: Controle de Falha
+
+Técnica: Valor de Borda
+
+Descrição
+Validar o seletor de idade no perfil do usuário para idades centenárias.
+
+Pré-condição
+Tela de edição de perfil aberta.
+
+Entrada
+
+Idade: 100 anos.
+
+Idade: 120 anos (Limite biológico teórico).
+
+Passos
+
+Tentar configurar a idade do usuário para 100 anos.
+
+Tentar configurar para 120 anos.
+
+Resultado Esperado
+O sistema deve aceitar as idades sem causar erro de cálculo nos algoritmos de dosagem baseados em idade/peso.
+
+Modo de Falha Relacionado: F11 – Erro de cálculo por parâmetro de idade extremo.
+CT-BV-14
+ID do Teste: CT-BV-14
+
+Tipo: Controle de Falha
+
+Técnica: Valor de Borda
+
+Descrição
+Validar o comportamento do sistema ao atingir o limite máximo de medicamentos cadastrados simultaneamente.
+
+Pré-condição
+Sistema configurado com um limite técnico (ex: 50 medicamentos ativos).
+
+Entrada
+
+Cadastro do 50º medicamento (Limite).
+
+Tentativa de cadastro do 51º medicamento (Excesso).
+
+Passos
+
+Adicionar medicamentos sucessivamente até atingir o número 50.
+
+Tentar adicionar mais um registro de medicação.
+
+Observar a estabilidade da lista de exibição e a mensagem de erro.
+
+Resultado Esperado
+O sistema deve processar os 50 registros sem lentidão e impedir o 51º, orientando o usuário a remover tratamentos antigos.
+
+Modo de Falha Relacionado: F27 – Latência alta ou crash por excesso de dados.
+
+CT-BV-15
+ID do Teste: CT-BV-15
+
+Tipo: Controle de Falha
+
+Técnica: Valor de Borda
+
+Descrição
+Testar a precisão do agendamento para medicamentos com intervalos mínimos entre doses.
+
+Pré-condição
+Tela de configuração de intervalo aberta.
+
+Entrada
+
+Intervalo de 1 hora (Mínimo permitido).
+
+Intervalo de 0 horas (Valor inválido).
+
+Passos
+
+Configurar um medicamento para ser tomado a cada 1 hora.
+
+Tentar configurar um medicamento para ser tomado a cada 0 horas.
+
+Salvar e verificar a geração dos próximos alertas no cronograma.
+
+Resultado Esperado
+O sistema deve aceitar o intervalo de 1h, mas bloquear o valor zero, impedindo a criação de um loop infinito de notificações.
+
+Modo de Falha Relacionado: F32 – Sobredosagem por erro de lógica de intervalo.
+
+CT-BV-16
+ID do Teste: CT-BV-16
+
+Tipo: Controle de Falha
+
+Técnica: Valor de Borda
+
+Descrição
+Validar o comportamento do histórico semanal no limite de transição de meses (ex: do dia 31 para o dia 01).
+
+Pré-condição
+Calendário do sistema no último dia do mês corrente.
+
+Entrada
+
+Registro de dose no dia 31.
+
+Consulta ao relatório semanal no dia 01 do mês seguinte.
+
+Passos
+
+Registrar a ingestão de todos os medicamentos no último dia do mês.
+
+Avançar a data do sistema para o dia 01.
+
+Acessar o gráfico de adesão da "última semana".
+
+Resultado Esperado
+O relatório deve exibir corretamente os dados do mês anterior de forma contínua, sem "buracos" ou perda de informações na transição.
+
+Modo de Falha Relacionado: F15 – Histórico corrompido ou incompleto.
