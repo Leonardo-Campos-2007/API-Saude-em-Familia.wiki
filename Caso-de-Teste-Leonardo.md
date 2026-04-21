@@ -2,7 +2,7 @@
 
 #  Partição de Equivalência
 
-## 🧪 CT-PE-01
+##  CT-PE-01
 * **ID do Teste:** CT-PE-01  
 * **Tipo:** Controle de Falha  
 * **Técnica:** Partição de Equivalência  
