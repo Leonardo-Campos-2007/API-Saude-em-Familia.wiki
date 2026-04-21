@@ -34,6 +34,7 @@ Representação dos riscos:
 * Leonardo
 * Henrique
 * Layssa
+* Gabriel
 
 ---
 
