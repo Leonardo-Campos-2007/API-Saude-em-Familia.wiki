@@ -96,4 +96,104 @@ Simular condição onde o sistema não consegue enviar o lembrete.
 - **Resultado esperado:**  
 O sistema registra a falha e tenta reenviar ou notifica o erro.
 
+---
+**Layssa S. Xavier R. Santos** 
+<img width="1157" height="595" alt="image" src="https://github.com/user-attachments/assets/abd5e93a-790d-4a13-bc5c-c231f6a755ef" />
 
+## T1 – Cadastro de Paciente com Validação de Idade
+- **Requisito relacionado:**  
+  RF1
+- **Descrição do teste:**  
+  Cadastrar um paciente informando idade fora do padrão esperado (ex: negativa ou muito elevada).
+- **Resultado esperado:**  
+  O sistema valida o campo idade e impede o cadastro com valores inválidos.
+
+---
+
+## T2 – Associação de Múltiplos Cuidadores ao Paciente
+- **Requisito relacionado:**  
+  RF2
+- **Descrição do teste:**  
+  Associar mais de um cuidador ao mesmo paciente.
+- **Resultado esperado:**  
+  O sistema permite múltiplos cuidadores vinculados ao paciente sem conflitos.
+
+---
+
+## T3 – Edição de Medicamento já Cadastrado
+- **Requisito relacionado:**  
+  RF3
+- **Descrição do teste:**  
+  Alterar dose e horário de um medicamento já registrado.
+- **Resultado esperado:**  
+  O sistema atualiza corretamente os dados e mantém a consistência das informações.
+
+---
+
+## T4 – Consulta do Histórico de Administração
+- **Requisito relacionado:**  
+  RF4
+- **Descrição do teste:**  
+  Acessar o histórico de administrações realizadas para um paciente.
+- **Resultado esperado:**  
+  O sistema exibe todas as administrações registradas corretamente.
+
+---
+
+## T5 – Cancelamento de Registro de Administração
+- **Requisito relacionado:**  
+  RF4
+- **Descrição do teste:**  
+  Cancelar um registro de administração feito incorretamente.
+- **Resultado esperado:**  
+  O sistema remove o registro e atualiza o histórico sem inconsistências.
+
+---
+
+## TF1 – Falha ao Salvar Dados por Queda de Conexão
+- **Modo de falha controlado:**  
+  F1 – Perda de dados
+- **Descrição do teste:**  
+  Simular queda de conexão durante o salvamento de dados do paciente.
+- **Resultado esperado:**  
+  O sistema evita perda de dados ou informa erro ao usuário.
+
+---
+
+## TF2 – Acesso com Permissão Insuficiente
+- **Modo de falha controlado:**  
+  F2 – Acesso indevido
+- **Descrição do teste:**  
+  Tentar acessar dados de outro paciente com perfil sem permissão.
+- **Resultado esperado:**  
+  O sistema bloqueia o acesso e mantém a segurança das informações.
+
+---
+
+## TF3 – Atraso no Disparo de Notificações
+- **Modo de falha controlado:**  
+  F3 – Atraso de notificação
+- **Descrição do teste:**  
+  Simular atraso no processamento de envio de alertas.
+- **Resultado esperado:**  
+  O sistema registra o atraso e tenta corrigir ou reenviar.
+
+---
+
+## TF4 – Registro Duplicado por Clique Rápido
+- **Modo de falha controlado:**  
+  F4 – Duplicidade
+- **Descrição do teste:**  
+  Realizar múltiplos cliques rápidos no botão de registrar administração.
+- **Resultado esperado:**  
+  O sistema registra apenas uma ocorrência e bloqueia duplicidade.
+
+---
+
+## TF5 – Inserção de Caracteres Inválidos em Campos Numéricos
+- **Modo de falha controlado:**  
+  F5 – Entrada inválida
+- **Descrição do teste:**  
+  Inserir letras ou símbolos em campos de dose do medicamento.
+- **Resultado esperado:**  
+  O sistema impede a entrada e exibe mensagem de validação.
