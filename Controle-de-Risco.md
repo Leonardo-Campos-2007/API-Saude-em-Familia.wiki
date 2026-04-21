@@ -1,6 +1,7 @@
 
 # Ações de Controle Baseadas em Teste
 
+Leonardo
 ## AC1 – Validação de Persistência
 - **Descrição sucinta do teste:**  
 Cadastrar uma medicação e verificar se o registro permanece salvo mesmo após atualização da página ou reinício da sessão.
