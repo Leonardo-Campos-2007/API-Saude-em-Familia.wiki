@@ -1,5 +1,3 @@
-# Henrique Filizola Salmito Ramos
-
 Modelo de Caso de Teste
 
 **ID do Teste:**  
