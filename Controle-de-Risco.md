@@ -77,3 +77,43 @@ F9 – Perda de dados offline (falha de sincronização).
 Instalar e executar as funções críticas do aplicativo em dispositivos físicos (ou emuladores) com versões de sistema operacional de gerações anteriores (ex: Android 8 ou iOS 12).
 - **Modo de falha controlado:**  
 F10 – Incompatibilidade com versões antigas.
+
+---
+
+**Layssa S. Xavier R. Santos**  
+## AC11 – Teste de Recuperação de Backup
+- **Descrição sucinta do teste:**
+Simular falhas no sistema (queda de energia, erro de servidor) e executar a restauração do backup para verificar se todos os dados do paciente são recuperados de forma íntegra e completa.
+- **Modo de falha controlado:** 
+F11 – Backup não executado corretamente.
+
+---
+
+## AC12 – Teste de Expiração e Renovação de Sessão
+- **Descrição sucinta do teste:**
+Simular diferentes tempos de uso do sistema, incluindo inatividade prolongada, para validar se a sessão expira corretamente e se o token é renovado sem impedir o acesso do usuário.
+- **Modo de falha controlado:** 
+F12 – Sessão expira incorretamente.
+
+---
+
+## AC13 – Teste de Validação de Relatórios
+- **Descrição sucinta do teste:**
+Gerar relatórios com diferentes volumes e combinações de dados e comparar os resultados com cálculos esperados para garantir consistência e precisão das informações.
+- **Modo de falha controlado:** 
+F13 – Geração de relatório incorreta.
+
+---
+
+## AC14 – Teste de Envio de Notificações para Cuidadores
+- **Descrição sucinta do teste:**
+Simular o envio de alertas em diferentes cenários (falha de rede, atraso, múltiplos envios) e validar se o sistema realiza reenvios automáticos e confirma a entrega ao cuidador.
+- **Modo de falha controlado:** 
+F14 – Falha no envio de alertas para cuidadores.
+
+---
+## AC15 – Teste de Consistência de Fuso Horário
+- **Descrição sucinta do teste:**
+Configurar o sistema em diferentes fusos horários e simular mudanças de horário de verão para verificar se os alertas de medicação são disparados nos horários corretos.
+- **Modo de falha controlado:** 
+F15 – Erro ao considerar fuso horário/horário de verão.
