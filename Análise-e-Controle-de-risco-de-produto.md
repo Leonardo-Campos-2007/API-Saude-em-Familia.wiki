@@ -30,6 +30,11 @@ Representação dos riscos:
 - **F1 (Perda de dados)** → Médio-alto 🟡  
 - **F2 (Segurança)** → Controlado, mas crítico ⚠️  
 
+## Contribuintes da tabela:
+* Leonardo
+* Henrique
+* Layssa
+
 ---
 
 ## Prioridades de ação
