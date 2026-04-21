@@ -83,9 +83,9 @@ F10 – Incompatibilidade com versões antigas.
 **Layssa S. Xavier R. Santos**  
 ## AC11 – Teste de Recuperação de Backup
 - **Descrição sucinta do teste:**
-Simular falhas no sistema (queda de energia, erro de servidor) e executar a restauração do backup para verificar se todos os dados do paciente são recuperados de forma íntegra e completa.
+    Simular falhas no sistema (queda de energia, erro de servidor) e executar a restauração do backup para verificar se todos os dados do paciente são       recuperados de forma íntegra e completa.
 - **Modo de falha controlado:** 
-F11 – Backup não executado corretamente.
+  F11 – Backup não executado corretamente.
 
 ---
 
