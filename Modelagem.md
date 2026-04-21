@@ -9,3 +9,7 @@ https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/wiki/Caso-de-teste-
 # Página Layssa:
 
 https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/wiki/Caso-de-teste-Layssa
+
+# Página PAULO:
+
+https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/wiki/Caso-de-teste-Paulo
