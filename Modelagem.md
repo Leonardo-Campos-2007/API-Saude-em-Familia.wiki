@@ -13,3 +13,7 @@ https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/wiki/Caso-de-teste-
 # Página PAULO:
 
 https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/wiki/Caso-de-teste-Paulo
+
+# Página Gabriel
+
+https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/wiki/Caso-de-Teste-Gabriel
