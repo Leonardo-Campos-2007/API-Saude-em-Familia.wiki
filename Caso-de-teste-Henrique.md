@@ -10,10 +10,10 @@
 **Tipo:** Controle de Falha  
 **Técnica:** Partição de Equivalência  
 
-###Descrição  
+### Descrição  
 Validar o comportamento do sistema ao cadastrar horários duplicados para o mesmo medicamento.  
 
-###Pré-condição  
+### Pré-condição  
 Usuário autenticado e com funcionalidade de cadastro disponível.  
 
 **Entrada**  
