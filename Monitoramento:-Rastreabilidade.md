@@ -187,3 +187,91 @@ O sistema registra a falha e tenta reenviar ou notifica o erro.
   Inserir letras ou símbolos em campos de dose do medicamento.
 - **Resultado esperado:**  
   O sistema impede a entrada e exibe mensagem de validação.
+
+**Gabriel Lanius Carletto**
+
+<img width="2226" height="515" alt="image" src="https://github.com/user-attachments/assets/cfda79bd-cf8c-4eaa-9f3c-81c6c2540a12" />
+
+## Testes de Aceite
+
+## T1 – Cadastro de Paciente com Sucesso
+
+- **Requisito relacionado:** RF1
+- **Descrição do teste:**
+Validar que o sistema permite cadastrar um paciente ao preencher todos os dados obrigatórios corretamente.
+- **Resultado esperado:**
+O paciente é salvo com sucesso e uma mensagem de confirmação é exibida.
+
+## T2 – Associação de Cuidador ao Paciente
+
+- **Requisito relacionado:** RF2
+- **Descrição do teste:**
+Verificar se é possível cadastrar um cuidador e associá-lo a um paciente existente.
+- **Resultado esperado:**
+O cuidador é vinculado ao paciente e passa a ter acesso às informações.
+
+## T3 – Cadastro de Medicamento com Dados Válidos
+
+- **Requisito relacionado:** RF3
+- **Descrição do teste:**
+Cadastrar um medicamento informando dose, frequência e horários válidos.
+- **Resultado esperado:**
+O medicamento é salvo corretamente e exibido na lista do paciente.
+
+## T4 – Registro de Administração de Medicamento
+
+- **Requisito relacionado:** RF4
+- **Descrição do teste:**
+Registrar a administração de um medicamento dentro da janela de tempo permitida.
+- **Resultado esperado:**
+O sistema registra a administração e atualiza o histórico.
+
+## T5 – Envio de Lembrete no Horário Programado
+
+- **Requisito relacionado:** RF4
+- **Descrição do teste:**
+Verificar se o sistema envia notificações no horário configurado para o medicamento.
+- **Resultado esperado:**
+Os cuidadores recebem o lembrete corretamente no horário definido.
+
+## Testes de Controle de Falhas
+
+## TF1 – Falha ao Cadastrar Paciente sem Dados Obrigatórios
+
+- **Modo de falha controlado:** F1 – Dados incompletos
+- **Descrição do teste:**
+Tentar cadastrar um paciente sem preencher campos obrigatórios.
+- **Resultado esperado:**
+O sistema impede o cadastro e exibe mensagem de erro.
+
+## TF2 – Falha na Associação de Cuidador Inexistente
+
+- **Modo de falha controlado:** F2 – Associação inválida
+- **Descrição do teste:**
+Tentar associar um cuidador que não está cadastrado no sistema.
+- **Resultado esperado:**
+O sistema bloqueia a ação e informa erro.
+
+## TF3 – Cadastro de Medicamento com Dados Inválidos
+
+- **Modo de falha controlado:** F3 – Dados inconsistentes
+- **Descrição do teste:**
+Cadastrar medicamento sem dose ou horários definidos.
+- **Resultado esperado:**
+O sistema não permite salvar e alerta o usuário.
+
+## TF4 – Registro Duplicado de Administração
+
+- **Modo de falha controlado:** F4 – Duplicidade de registro
+- **Descrição do teste:**
+Tentar registrar duas administrações para o mesmo horário (teste de cliques rápidos ou concorrência).
+- **Resultado esperado:**
+O sistema impede a duplicidade e exibe um aviso ao usuário.
+
+## TF5 – Falha no Envio de Notificação
+
+- **Modo de falha controlado:** F5 – Notificação não enviada
+- **Descrição do teste:**
+Simular uma condição de erro no serviço de mensageria/push no momento do disparo.
+- **Resultado esperado:**
+O sistema registra a falha internamente e executa uma rotina de tentativa de reenvio ou gera um alerta de erro de sistema.
