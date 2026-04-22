@@ -275,3 +275,152 @@ O sistema impede a duplicidade e exibe um aviso ao usuário.
 Simular uma condição de erro no serviço de mensageria/push no momento do disparo.
 - **Resultado esperado:**
 O sistema registra a falha internamente e executa uma rotina de tentativa de reenvio ou gera um alerta de erro de sistema.
+
+**Henrique Filizola Salmito Ramos**
+# Monitoramento: Rastreabilidade
+
+## Testes de Aceite e Controle de Falhas
+
+---
+
+## Testes de Aceite
+
+### T1 – Configuração de Horários de Medicamento
+
+**Requisito relacionado:** R1  
+
+**Descrição do teste:**  
+Validar que o sistema permite configurar múltiplos horários para um medicamento.  
+
+**Resultado esperado:**  
+Os horários são salvos corretamente e exibidos para o usuário.  
+
+---
+
+### T2 – Visualização da Lista de Medicamentos
+
+**Requisito relacionado:** R2  
+
+**Descrição do teste:**  
+Verificar se o sistema exibe todos os medicamentos cadastrados para um paciente.  
+
+**Resultado esperado:**  
+A lista de medicamentos é exibida corretamente, com todas as informações associadas.  
+
+---
+
+### T3 – Atualização de Dados do Paciente
+
+**Requisito relacionado:** R3  
+
+**Descrição do teste:**  
+Editar informações do paciente, como nome ou idade.  
+
+**Resultado esperado:**  
+Os dados são atualizados com sucesso e refletidos no sistema.  
+
+---
+
+### T4 – Configuração de Preferências de Notificação
+
+**Requisito relacionado:** R4  
+
+**Descrição do teste:**  
+Alterar configurações de notificação (ativar/desativar alertas).  
+
+**Resultado esperado:**  
+O sistema salva as preferências e aplica corretamente nas notificações.  
+
+---
+
+### T5 – Consulta de Próximas Medicações
+
+**Requisito relacionado:** R5  
+
+**Descrição do teste:**  
+Visualizar os próximos horários de medicamentos programados.  
+
+**Resultado esperado:**  
+O sistema exibe corretamente os horários futuros das medicações.  
+
+---
+
+## Testes de Controle de Falhas
+
+### TF1 – Falha na Sincronização de Dados
+
+**Modo de falha controlado:** F21  
+
+**Descrição do teste:**  
+Simular uso do sistema sem conexão e posterior reconexão.  
+
+**Resultado esperado:**  
+O sistema deve sincronizar os dados corretamente após restabelecer a conexão.  
+
+---
+
+### TF2 – Falha na Atualização de Medicamento
+
+**Modo de falha controlado:** F22  
+
+**Descrição do teste:**  
+Editar um medicamento e verificar se a alteração não é aplicada corretamente.  
+
+**Resultado esperado:**  
+O sistema deve garantir a atualização em todas as telas ou indicar erro.  
+
+---
+
+### TF3 – Exclusão Incompleta de Medicamento
+
+**Modo de falha controlado:** F23  
+
+**Descrição do teste:**  
+Excluir um medicamento e verificar se ainda restam dados associados.  
+
+**Resultado esperado:**  
+Todos os dados relacionados devem ser removidos corretamente.  
+
+---
+
+### TF4 – Falha no Registro de Notificações
+
+**Modo de falha controlado:** F24  
+
+**Descrição do teste:**  
+Disparar notificações e verificar ausência no histórico.  
+
+**Resultado esperado:**  
+O sistema deve registrar todas as notificações no histórico corretamente.  
+
+---
+
+### TF5 – Falha ao Salvar Preferências do Usuário
+
+**Modo de falha controlado:** F25  
+
+**Descrição do teste:**  
+Alterar configurações do usuário e reiniciar o sistema.  
+
+**Resultado esperado:**  
+As preferências devem permanecer salvas após reinício.  
+
+---
+
+## Matriz de Rastreabilidade
+
+| Teste | R1 | R2 | R3 | R4 | R5 | F21 | F22 | F23 | F24 | F25 |
+|------|----|----|----|----|----|-----|-----|-----|-----|-----|
+| T1   | A  | -  | -  | -  | -  | -   | -   | -   | -   | -   |
+| T2   | -  | A  | -  | -  | -  | -   | -   | -   | -   | -   |
+| T3   | -  | -  | A  | -  | -  | -   | -   | -   | -   | -   |
+| T4   | -  | -  | -  | A  | -  | -   | -   | -   | -   | -   |
+| T5   | -  | -  | -  | -  | A  | -   | -   | -   | -   | -   |
+| TF1  | -  | -  | -  | -  | -  | P   | -   | -   | -   | -   |
+| TF2  | -  | -  | -  | -  | -  | -   | C   | -   | -   | -   |
+| TF3  | -  | -  | -  | -  | -  | -   | -   | I   | -   | -   |
+| TF4  | -  | -  | -  | -  | -  | -   | -   | -   | C   | -   |
+| TF5  | -  | -  | -  | -  | -  | -   | -   | -   | -   | A   |
+
+---
+
