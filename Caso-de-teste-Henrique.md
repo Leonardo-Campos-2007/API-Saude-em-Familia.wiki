@@ -1,114 +1,92 @@
 # Henrique Filizola Salmito Ramos 
 
- Casos de Teste
+# Casos de Teste 
 
-Partição de Equivalência
+## 📌 Partição de Equivalência (Foco: Cadastro de Remédio)
 
-**ID do Teste:** CT1  
+---
+
+### CT-MED-01
+
+**ID do Teste:** CT-MED-01  
 **Tipo:** Aceite  
 **Técnica:** Partição de Equivalência  
 
-**Descrição:** Validar acesso com credenciais corretas  
-**Pré-condição:** Usuário cadastrado  
-**Entrada:** Usuário e senha válidos  
+**Descrição:** Validar cadastro de intervalo de horas válido (ex: a cada 8h)  
+**Entrada:** Valor "8" no campo de intervalo  
 
-**Passos:**  
-1. Acessar tela de login  
-2. Inserir credenciais  
-3. Clicar em entrar  
-
-**Resultado Esperado:** Login realizado com sucesso  
+**Resultado Esperado:**  
+Agendamento salvo com sucesso e notificações programadas corretamente  
 
 ---
 
-**ID do Teste:** CT2  
+### CT-MED-02
+
+**ID do Teste:** CT-MED-02  
 **Tipo:** Controle de Falha  
 **Técnica:** Partição de Equivalência  
 
-**Descrição:** Validar rejeição de acesso  
-**Pré-condição:** Sistema disponível  
-**Entrada:** Dados inválidos  
+**Descrição:** Validar rejeição de frequência impossível (ex: 0 vezes ao dia)  
+**Entrada:** Valor "0" no campo de frequência diária  
 
-**Passos:**  
-1. Acessar login  
-2. Inserir dados incorretos  
-3. Tentar entrar  
-
-**Resultado Esperado:** Acesso negado  
-**Modo de Falha Relacionado:** F5  
+**Resultado Esperado:**  
+Sistema deve impedir a gravação e exibir alerta de "Frequência Inválida"  
 
 ---
 
- Valor de Borda
-
-**ID do Teste:** CT3  
-**Tipo:** Controle de Falha  
-**Técnica:** Valor de Borda  
-
-**Descrição:** Validar envio de mensagem vazia  
-**Pré-condição:** Usuário logado  
-**Entrada:** ""  
-
-**Passos:**  
-1. Abrir chat  
-2. Inserir mensagem vazia  
-3. Enviar  
-
-**Resultado Esperado:** Envio bloqueado  
-**Modo de Falha Relacionado:** F1  
+## 📌 Análise de Valor de Borda (Foco: Dosagem e Horário)
 
 ---
 
-**ID do Teste:** CT4  
+### CT-MED-03
+
+**ID do Teste:** CT-MED-03  
 **Tipo:** Aceite  
 **Técnica:** Valor de Borda  
 
-**Descrição:** Validar envio no limite máximo permitido  
-**Pré-condição:** Usuário logado  
-**Entrada:** Mensagem com tamanho máximo  
+**Descrição:** Validar o disparo da notificação no horário exato configurado  
+**Entrada:** Horário atual igual ao horário agendado (ex: 08:00:00)  
 
-**Passos:**  
-1. Abrir chat  
-2. Inserir mensagem longa  
-3. Enviar  
-
-**Resultado Esperado:** Mensagem enviada com sucesso  
+**Resultado Esperado:**  
+A notificação de "Hora do Remédio" deve aparecer imediatamente no dispositivo do paciente  
 
 ---
 
-Tabela de Decisão
+### CT-MED-04
 
-| Conexão | Mensagem válida | Resultado |
-|--------|----------------|----------|
-| Sim | Sim | Envia |
-| Sim | Não | Não envia |
-| Não | Sim | Falha |
-| Não | Não | Falha |
-
-**ID do Teste:** CT5  
+**ID do Teste:** CT-MED-04  
 **Tipo:** Controle de Falha  
-**Técnica:** Tabela de Decisão  
+**Técnica:** Valor de Borda  
 
-**Descrição:** Validar envio em diferentes condições  
-**Pré-condição:** Usuário logado  
+**Descrição:** Validar limite mínimo de caracteres no nome do medicamento  
+**Entrada:** Campo de nome com apenas 1 caractere ou vazio  
 
-**Resultado Esperado:** Sistema responde corretamente conforme cenário  
-**Modo de Falha Relacionado:** F1  
+**Resultado Esperado:**  
+Sistema deve bloquear o cadastro e solicitar um nome válido (mínimo de 3 caracteres)  
 
 ---
 
-| Usuário online | Sistema ativo | Resultado |
-|---------------|--------------|----------|
-| Sim | Sim | Recebe |
-| Sim | Não | Não recebe |
-| Não | Sim | Não recebe |
-| Não | Não | Não recebe |
+## 📌 Tabela de Decisão (Foco: Alerta Familiar)
 
-**ID do Teste:** CT6  
-**Tipo:** Aceite  
+Esta técnica valida a regra de negócio onde o familiar é notificado caso o paciente não tome o medicamento no tempo adequado.
+
+---
+
+### CT-MED-05
+
+| Paciente tomou o remédio? | Tempo de atraso > 15 min? | Familiar está monitorando? | Resultado Esperado                         |
+|---------------------------|---------------------------|-----------------------------|--------------------------------------------|
+| Sim                       | Não                       | Sim                         | Não envia alerta ao familiar               |
+| Não                       | Sim                       | Sim                         | Envia alerta de urgência ao familiar       |
+| Não                       | Não                       | Sim                         | Aguarda o tempo limite                     |
+| Não                       | Sim                       | Não                         | Registra falha no sistema                  |
+
+**ID do Teste:** CT-MED-05  
+**Tipo:** Aceite / Controle de Falha  
 **Técnica:** Tabela de Decisão  
 
-**Descrição:** Validar recebimento de mensagens  
-**Pré-condição:** Dois usuários conectados  
+**Descrição:**  
+Validar a lógica de notificação para familiares com base no comportamento do paciente e no tempo de atraso  
 
-**Resultado Esperado:** Mensagem recebida quando condições atendidas  
+**Resultado Esperado:**  
+Sistema deve executar corretamente as ações conforme cada cenário definido na tabela  
