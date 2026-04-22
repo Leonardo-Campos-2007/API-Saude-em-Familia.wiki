@@ -1,5 +1,4 @@
 # Henrique Filizola Salmito Ramos 
-# Casos de Teste
 
 ## Partição de Equivalência
 
