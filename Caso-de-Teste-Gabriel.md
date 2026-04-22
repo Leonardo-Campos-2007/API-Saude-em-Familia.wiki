@@ -4,7 +4,7 @@
 
 ## Testes de Aceite
 
-### CT-AC-01
+### CT-TD-01
 
 - **ID do Teste:** CT-TD-01
 - **Tipo:** Aceite
@@ -21,7 +21,7 @@ Selecionar o paciente que concedeu o acesso.
 - **Resultado Esperado:** O sistema exibe os dados de saúde conforme o nível de permissão concedido.
 - **Modo de Falha Relacionado:** F16.
 
-### CT-AC-02
+### CT-PE-02
 
 - **ID do Teste:** CT-PE-02
 - **Tipo:** Aceite
@@ -37,7 +37,7 @@ Consultar o dashboard de saúde do paciente.
 - **Resultado Esperado:** A API processa o dado com sucesso e o valor "72 bpm" aparece no gráfico.
 - **Modo de Falha Relacionado:** F17.
 
-### CT-AC-03
+### CT-TD-03
 
 - **ID do Teste:** CT-TD-03
 - **Tipo:** Aceite
@@ -56,7 +56,7 @@ Consultar o painel de logs/auditoria.
 
 ## Testes de Controle de Falha
 
-### CT-CF-01
+### CT-PE-01
 
 - **ID do Teste:** CT-PE-01
 - **Tipo:** Controle de Falha
@@ -72,7 +72,7 @@ Validar o código de status HTTP retornado.
 - **Resultado Esperado:** O sistema retorna 403 Forbidden e não entrega os dados.
 - **Modo de Falha Relacionado:** F16.
 
-### CT-CF-02
+### CT-VB-02
 
 - **ID do Teste:** CT-VB-02
 - **Tipo:** Controle de Falha
@@ -88,7 +88,7 @@ Analisar a resposta a partir da 61ª requisição.
 - **Resultado Esperado:** O sistema retorna 429 Too Many Requests e protege os recursos do servidor.
 - **Modo de Falha Relacionado:** F18.
 
-### CT-CF-03
+### CT-TD-03
 
 - **ID do Teste:** CT-TD-03
 - **Tipo:** Controle de Falha
