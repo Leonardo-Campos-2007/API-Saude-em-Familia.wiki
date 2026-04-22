@@ -6,7 +6,7 @@
 
 ### CT-AC-01
 
-- **ID do Teste:** CT-AC-01
+- **ID do Teste:** CT-TD-01
 - **Tipo:** Aceite
 - **Técnica:** Tabela de Decisão
 - **Descrição:** Validar se o familiar autorizado consegue visualizar os dados do paciente após o consentimento.
@@ -23,7 +23,7 @@ Selecionar o paciente que concedeu o acesso.
 
 ### CT-AC-02
 
-- **ID do Teste:** CT-AC-02
+- **ID do Teste:** CT-PE-02
 - **Tipo:** Aceite
 - **Técnica:** Partição de Equivalência
 - **Descrição:** Verificar a recepção e o processamento de dados de batimentos cardíacos vindos de um smartwatch.
@@ -39,7 +39,7 @@ Consultar o dashboard de saúde do paciente.
 
 ### CT-AC-03
 
-- **ID do Teste:** CT-AC-03
+- **ID do Teste:** CT-TD-03
 - **Tipo:** Aceite
 - **Técnica:** Tabela de Decisão
 - **Descrição:** Validar a geração de log de auditoria após a alteração de uma prescrição.
@@ -58,7 +58,7 @@ Consultar o painel de logs/auditoria.
 
 ### CT-CF-01
 
-- **ID do Teste:** CT-CF-01
+- **ID do Teste:** CT-PE-01
 - **Tipo:** Controle de Falha
 - **Técnica:** Partição de Equivalência
 - **Descrição:** Bloquear tentativa de acesso a dados de paciente sem o consentimento prévio (BOLA).
@@ -74,7 +74,7 @@ Validar o código de status HTTP retornado.
 
 ### CT-CF-02
 
-- **ID do Teste:** CT-CF-02
+- **ID do Teste:** CT-VB-02
 - **Tipo:** Controle de Falha
 - **Técnica:** Valor de Borda
 - **Descrição:** Impedir a sobrecarga da API por excesso de requisições (Rate Limit).
@@ -90,7 +90,7 @@ Analisar a resposta a partir da 61ª requisição.
 
 ### CT-CF-03
 
-- **ID do Teste:** CT-CF-03
+- **ID do Teste:** CT-TD-03
 - **Tipo:** Controle de Falha
 - **Técnica:** Tabela de Decisão
 - **Descrição:** Garantir que dados sensíveis (CPF/Senha) não apareçam em texto claro nos logs de erro.
