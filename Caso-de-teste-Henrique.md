@@ -14,19 +14,19 @@
 Validar o comportamento do sistema ao cadastrar horários duplicados para o mesmo medicamento.  
 
 **Pré-condição**  
-Usuário possui medicamento cadastrado.  
+Usuário autenticado e com funcionalidade de cadastro disponível.  
 
 **Entrada**  
-Horário 1 → 10:00  
-Horário 2 → 10:00 (duplicado)  
+Horário 1: 10:00  
+Horário 2: 10:00 (duplicado)  
 
 **Passos**  
 Cadastrar um medicamento com horário 10:00  
 Tentar cadastrar o mesmo medicamento novamente no mesmo horário  
-Confirmar operação  
+Confirmar o cadastro  
 
 **Resultado Esperado**  
-O sistema deve impedir duplicidade ou alertar o usuário sobre conflito de horário.  
+O sistema deve impedir o cadastro duplicado ou alertar o usuário sobre conflito de horário.  
 
 **Modo de Falha Relacionado:** F2  
 
@@ -39,19 +39,19 @@ O sistema deve impedir duplicidade ou alertar o usuário sobre conflito de horá
 **Técnica:** Partição de Equivalência  
 
 **Descrição**  
-Validar cadastro de medicamento com diferentes categorias de dosagem.  
+Validar o cadastro de medicamento com diferentes tipos de dosagem.  
 
 **Pré-condição**  
-Sistema com tipos de dosagem definidos.  
+Sistema disponível com campos de dosagem habilitados.  
 
 **Entrada**  
-Dosagem válida (ex: 500mg)  
-Dosagem inválida (ex: texto livre "abc")  
+Dosagem válida: 500mg  
+Dosagem inválida: "abc"  
 
 **Passos**  
 Cadastrar medicamento com dosagem válida  
 Cadastrar medicamento com dosagem inválida  
-Comparar comportamento  
+Comparar comportamento do sistema  
 
 **Resultado Esperado**  
 Dosagem válida → aceita  
@@ -72,22 +72,22 @@ Dosagem inválida → rejeitada com mensagem de erro
 **Técnica:** Valor de Borda  
 
 **Descrição**  
-Validar limite máximo de horários cadastrados para um mesmo medicamento.  
+Validar o limite máximo de horários cadastrados para um mesmo medicamento.  
 
 **Pré-condição**  
 Usuário autenticado no sistema.  
 
 **Entrada**  
-Número máximo permitido de horários  
-Número acima do limite permitido  
+Quantidade máxima permitida de horários  
+Quantidade acima do limite permitido  
 
 **Passos**  
-Cadastrar medicamento com quantidade máxima de horários  
+Cadastrar medicamento com número máximo de horários  
 Tentar adicionar um horário extra  
 Salvar configuração  
 
 **Resultado Esperado**  
-Sistema deve permitir até o limite e bloquear valores excedentes  
+Sistema deve aceitar até o limite e bloquear valores excedentes  
 
 **Modo de Falha Relacionado:** F4  
 
@@ -100,23 +100,23 @@ Sistema deve permitir até o limite e bloquear valores excedentes
 **Técnica:** Valor de Borda  
 
 **Descrição**  
-Validar comportamento do sistema no limite de tempo entre notificações.  
+Validar comportamento do sistema no limite mínimo de intervalo entre notificações.  
 
 **Pré-condição**  
 Sistema com agendamento ativo.  
 
 **Entrada**  
-Intervalo mínimo permitido (ex: 1 minuto)  
-Intervalo abaixo do mínimo (ex: 0 minuto)  
+Intervalo mínimo permitido: 1 minuto  
+Intervalo inválido: 0 minuto  
 
 **Passos**  
 Configurar intervalo mínimo permitido  
-Configurar intervalo abaixo do mínimo  
-Observar comportamento  
+Configurar intervalo inválido  
+Verificar resposta do sistema  
 
 **Resultado Esperado**  
 Intervalo válido → aceito  
-Intervalo inválido → rejeitado com aviso  
+Intervalo inválido → rejeitado com mensagem de erro  
 
 **Modo de Falha Relacionado:** F1  
 
@@ -133,10 +133,10 @@ Intervalo inválido → rejeitado com aviso
 **Técnica:** Tabela de Decisão  
 
 **Descrição**  
-Validar comportamento do sistema no envio de notificações baseado no status do usuário.  
+Validar o envio de notificações conforme o status do usuário e configurações do sistema.  
 
 **Pré-condição**  
-Usuário com medicamento agendado.  
+Usuário com notificações configuráveis e medicamento agendado.  
 
 **Entrada**
 
@@ -149,11 +149,11 @@ Usuário com medicamento agendado.
 
 **Passos**  
 Configurar cada cenário da tabela  
-Aguardar horário de notificação  
-Validar comportamento  
+Aguardar o horário da notificação  
+Verificar comportamento do sistema  
 
 **Resultado Esperado**  
-Sistema deve respeitar as configurações de notificação em cada cenário  
+Sistema deve respeitar as configurações de notificação em todos os cenários  
 
 **Modo de Falha Relacionado:** F5  
 
@@ -166,10 +166,10 @@ Sistema deve respeitar as configurações de notificação em cada cenário
 **Técnica:** Tabela de Decisão  
 
 **Descrição**  
-Validar comportamento do sistema ao registrar confirmação de uso do medicamento.  
+Validar o registro de confirmação do uso do medicamento pelo usuário.  
 
 **Pré-condição**  
-Medicamento agendado para o usuário.  
+Medicamento previamente agendado no sistema.  
 
 **Entrada**
 
@@ -181,11 +181,11 @@ Medicamento agendado para o usuário.
 | Não              | Não                  | Marca como perdido|
 
 **Passos**  
-Executar cada cenário  
-Registrar ou não a ação do usuário  
-Verificar registros  
+Executar cada cenário da tabela  
+Simular ação do usuário  
+Verificar registros no sistema  
 
 **Resultado Esperado**  
-Sistema deve registrar corretamente o estado conforme cada condição  
+Sistema deve registrar corretamente o status conforme cada condição  
 
 **Modo de Falha Relacionado:** F6  
