@@ -4,21 +4,21 @@
 
 ## Testes de Aceite
 
-### CT-TD-01
+### CT-VB-01
 
-- **ID do Teste:** CT-TD-01
+- **ID do Teste:** CT-VB-01
 - **Tipo:** Aceite
-- **Técnica:** Tabela de Decisão
-- **Descrição:** Validar se o familiar autorizado consegue visualizar os dados do paciente após o consentimento.
-- **Pré-condição:** O paciente concedeu permissão de acesso ao familiar no sistema.
-- **Entrada:** Login do familiar e acesso ao perfil do paciente vinculado.
-
+- **Técnica:** Valor de Borda
+- **Descrição:** Validar o acesso do familiar no limite máximo de tempo permitido para um convite de consentimento.
+- **Pré-condição:** O paciente gerou um convite de acesso para o familiar exatamente há 23 horas e 59 minutos.
+- **Entrada:** Login do familiar e tentativa de aceitar o convite no limite da expiração.
 - **Passos:**
-Realizar login com a conta do familiar.
-Acessar a lista de pacientes vinculados.
-Selecionar o paciente que concedeu o acesso.
+O paciente gera o link de consentimento.
+Aguardar o tempo limítrofe (perto das 24h).
+O familiar clica no link e realiza o login.
+Tentar visualizar os dados do paciente.
 
-- **Resultado Esperado:** O sistema exibe os dados de saúde conforme o nível de permissão concedido.
+- **Resultado Esperado:**O sistema deve permitir o acesso, pois o convite ainda é válido por 1 minuto.
 - **Modo de Falha Relacionado:** F16.
 
 ### CT-PE-02
