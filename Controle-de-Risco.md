@@ -119,3 +119,50 @@ F10 – Incompatibilidade com versões antigas.
   Configurar o sistema em diferentes fusos horários e simular mudanças de horário de verão para verificar se os alertas de medicação são disparados nos horários corretos.
 - **Modo de falha controlado:**  
   F15 – Erro ao considerar fuso horário/horário de verão.
+
+---
+
+**Gustavo da Silva Corrêa**
+
+## AC26 – Teste de Obrigatoriedade de Cuidador no Cadastro
+
+* **Descrição sucinta do teste:**
+  Tentar cadastrar um paciente sem associar nenhum cuidador e verificar se o sistema rejeita a operação com mensagem de erro descritiva.
+* **Modo de falha controlado:**
+  F26 – Cadastro de paciente aceito sem nenhum cuidador associado
+
+---
+
+## AC27 – Teste de Formato de E-mail do Cuidador
+
+* **Descrição sucinta do teste:**
+  Enviar requisições de cadastro de cuidador com e-mails em formatos inválidos (sem @, sem domínio, com espaços) e verificar se o sistema rejeita todas com HTTP 400.
+* **Modo de falha controlado:**
+  F27 – E-mail do cuidador aceito com formato inválido
+
+---
+
+## AC28 – Teste de Valor Limite no Horário de Administração
+
+* **Descrição sucinta do teste:**
+  Cadastrar medicamentos com horários nos limites válidos (00:00, 23:59), nos limites inválidos (24:00, -01:00) e com texto livre, verificando se o sistema aceita apenas os formatos HH:MM dentro do intervalo permitido.
+* **Modo de falha controlado:**
+  F28 – Horário de administração aceito com formato inválido
+
+---
+
+## AC29 – Teste de Janela de Tolerância no Registro de Administração
+
+* **Descrição sucinta do teste:**
+  Registrar administrações dentro e fora da janela de tolerância definida para o horário programado e validar que o sistema aceita apenas os registros dentro da janela, rejeitando os demais com resposta de erro.
+* **Modo de falha controlado:**
+  F29 – Registro de administração aceito fora da janela de tolerância
+
+---
+
+## AC30 – Teste de Bloqueio de Remoção do Único Cuidador
+
+* **Descrição sucinta do teste:**
+  Tentar remover o único cuidador associado a um paciente e verificar se o sistema bloqueia a operação com HTTP 422, mantendo o vínculo intacto.
+* **Modo de falha controlado:**
+  F30 – Remoção do único cuidador associado a um paciente aceita sem bloqueio
