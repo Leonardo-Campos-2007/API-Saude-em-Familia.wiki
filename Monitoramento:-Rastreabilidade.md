@@ -101,6 +101,8 @@ O sistema registra a falha e tenta reenviar ou notifica o erro.
 **Layssa S. Xavier R. Santos** 
 <img width="1157" height="595" alt="image" src="https://github.com/user-attachments/assets/abd5e93a-790d-4a13-bc5c-c231f6a755ef" />
 
+## Testes de Aceite
+
 ## T1 – Cadastro de Paciente com Validação de Idade
 - **Requisito relacionado:** RF1
 - **Descrição do teste:**  
@@ -145,6 +147,8 @@ O sistema registra a falha e tenta reenviar ou notifica o erro.
   O sistema remove o registro e atualiza o histórico sem inconsistências.
 
 ---
+
+## Testes de Controle de Falhas
 
 ## TF1 – Falha ao Salvar Dados por Queda de Conexão
 - **Modo de falha controlado:** F1 – Perda de dados
