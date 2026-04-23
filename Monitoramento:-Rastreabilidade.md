@@ -425,3 +425,114 @@ As preferências devem permanecer salvas após reinício.
 
 ---
 
+---
+
+**Gustavo da Silva Corrêa**
+
+<img width="1593" height="394" alt="{679EEA29-5BA5-4439-B3F3-9631DB3A03BD}" src="https://github.com/user-attachments/assets/3f3afd79-4b9d-42ff-8958-5b89216e3df9" />
+
+## Testes de Aceite e Controle de Falhas
+
+## Testes de Aceite
+
+## T1 – Cadastro de Paciente Exige Cuidador Vinculado
+
+* **Requisito relacionado:** RF1
+* **Descrição do teste:**
+  Tentar finalizar o cadastro de um paciente sem associar nenhum cuidador.
+* **Resultado esperado:**
+  O sistema rejeita o cadastro e exibe mensagem informando que ao menos um cuidador deve ser vinculado.
+
+---
+
+## T2 – Cadastro de Cuidador com E-mail Válido
+
+* **Requisito relacionado:** RF2
+* **Descrição do teste:**
+  Cadastrar um cuidador informando e-mail em formato válido (ex: nome@dominio.com).
+* **Resultado esperado:**
+  O cuidador é salvo com sucesso e associado ao paciente correspondente.
+
+---
+
+## T3 – Cadastro de Medicamento com Horário Válido
+
+* **Requisito relacionado:** RF3
+* **Descrição do teste:**
+  Cadastrar um medicamento informando horário no formato HH:MM dentro do intervalo permitido (00:00 a 23:59).
+* **Resultado esperado:**
+  O medicamento é salvo corretamente com o horário programado e exibido na lista do paciente.
+
+---
+
+## T4 – Registro de Administração Dentro da Janela de Tolerância
+
+* **Requisito relacionado:** RF4
+* **Descrição do teste:**
+  Registrar a administração de um medicamento dentro da janela de tolerância definida para o horário programado.
+* **Resultado esperado:**
+  O sistema aceita o registro e atualiza o histórico de administrações corretamente.
+
+---
+
+## T5 – Bloqueio de Remoção do Único Cuidador
+
+* **Requisito relacionado:** RF2
+* **Descrição do teste:**
+  Tentar remover o único cuidador associado a um paciente.
+* **Resultado esperado:**
+  O sistema bloqueia a operação e informa que o paciente deve ter ao menos um cuidador vinculado.
+
+---
+
+## Testes de Controle de Falhas
+
+## TF1 – Rejeição de Cadastro de Paciente sem Cuidador
+
+* **Modo de falha controlado:** F26 – Cadastro de paciente aceito sem nenhum cuidador associado
+* **Descrição do teste:**
+  Enviar requisição de cadastro de paciente sem nenhum cuidador e verificar se o sistema retorna erro.
+* **Resultado esperado:**
+  O sistema retorna HTTP 422 e impede a criação do paciente.
+
+---
+
+## TF2 – Rejeição de E-mail com Formato Inválido
+
+* **Modo de falha controlado:** F27 – E-mail do cuidador aceito com formato inválido
+* **Descrição do teste:**
+  Enviar e-mails inválidos (sem @, sem domínio, com espaços) no cadastro de cuidador.
+* **Resultado esperado:**
+  O sistema retorna HTTP 400 para cada formato inválido e não persiste o registro.
+
+---
+
+## TF3 – Rejeição de Horário de Medicamento Fora do Formato
+
+* **Modo de falha controlado:** F28 – Horário de administração aceito com formato inválido
+* **Descrição do teste:**
+  Enviar horários inválidos (24:00, -01:00, texto livre) no cadastro de medicamento.
+* **Resultado esperado:**
+  O sistema retorna HTTP 400 e não salva o medicamento com horário inválido.
+
+---
+
+## TF4 – Rejeição de Administração Fora da Janela de Tolerância
+
+* **Modo de falha controlado:** F29 – Registro de administração aceito fora da janela de tolerância
+* **Descrição do teste:**
+  Registrar administração de medicamento fora da janela de tolerância do horário programado.
+* **Resultado esperado:**
+  O sistema retorna HTTP 422 e não registra a administração fora do período permitido.
+
+---
+
+## TF5 – Bloqueio de Remoção do Último Cuidador
+
+* **Modo de falha controlado:** F30 – Remoção do único cuidador associado a um paciente aceita sem bloqueio
+* **Descrição do teste:**
+  Tentar remover via API o único cuidador vinculado a um paciente.
+* **Resultado esperado:**
+  O sistema retorna HTTP 422 e mantém o vínculo intacto, impedindo que o paciente fique sem responsável.
+
+---
