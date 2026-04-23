@@ -35,6 +35,7 @@ Representação dos riscos:
 * Henrique
 * Layssa
 * Gabriel
+* Gustavo da Silva Corrêa
 
 ---
 
@@ -73,3 +74,8 @@ Auditoria de Dados | F20 – Log de eventos incompleto ou exposto | Impossibilid
 | Exclusão de medicação     | F23 – Exclusão parcial de dados                         | Resíduos de dados causam inconsistência no sistema          | Falha na remoção em cascata no banco de dados           | 8 | 4 | 6 | 192 | Teste de Exclusão: Remover medicação e verificar se todos os dados relacionados foram corretamente apagados |
 | Histórico de notificações | F24 – Notificações não registradas no histórico         | Perda de rastreabilidade das ações do sistema               | Falha no log ou armazenamento de eventos                | 7 | 5 | 5 | 175 | Teste de Registro de Eventos: Disparar notificações e validar se todas são registradas corretamente no histórico |
 | Configuração do usuário   | F25 – Preferências não salvas corretamente              | Configurações do usuário são perdidas                       | Falha na persistência local ou sincronização            | 6 | 6 | 5 | 180 | Teste de Persistência: Alterar configurações e validar manutenção após logout, reinício do app e troca de dispositivo |
+| Cadastro de paciente | F26 – Cadastro de paciente aceito sem nenhum cuidador associado | Paciente fica sem responsável; nenhum lembrete é enviado | Ausência de regra de negócio exigindo ao menos um cuidador no cadastro | 8 | 5 | 4 | 160 | Teste Funcional: Tentar cadastrar paciente sem associar cuidador e validar que o sistema rejeita com erro descritivo. |
+| Cadastro de cuidador | F27 – E-mail do cuidador aceito com formato inválido | Notificações nunca chegam ao destinatário; cuidador inacessível pelo sistema | Ausência de validação de formato de e-mail no backend | 6 | 5 | 3 | 90 | Teste de Particionamento de Equivalência: Enviar e-mails com formatos inválidos (sem @, sem domínio, com espaços) e validar rejeição HTTP 400. |
+| Cadastro de medicamento | F28 – Horário de administração aceito com formato inválido (ex.: 25:00 ou texto livre) | Agendador não consegue programar lembrete; medicamento sem notificação | Ausência de validação de formato HH:MM no backend | 7 | 5 | 3 | 105 | Teste de Valor Limite: Enviar horários no limite (00:00, 23:59) e fora do limite (24:00, -01:00, texto) e validar comportamento da API. |
+| Registro de administração | F29 – Registro de administração aceito fora da janela de tolerância do horário programado | Histórico impreciso; relatórios de adesão ao tratamento incorretos | Ausência de validação de janela de tolerância no endpoint de registro | 7 | 4 | 5 | 140 | Teste de Tabela de Decisão: Registrar administrações dentro e fora da janela de tolerância e validar quais são aceitas ou rejeitadas. |
+| Associação cuidador-paciente | F30 – Remoção do único cuidador associado a um paciente aceita sem bloqueio | Paciente fica sem responsável; nenhum lembrete é enviado a partir da remoção | Ausência de validação de mínimo de cuidadores antes de executar a remoção | 8 | 3 | 4 | 96 | Teste Funcional: Tentar remover o único cuidador de um paciente e validar que o sistema bloqueia a operação com HTTP 422. |
