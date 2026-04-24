@@ -21,3 +21,7 @@ https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/wiki/Caso-de-Teste-
 # Página Gustavo:
 
 https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/wiki/Caso-de-Teste-Gustavo
+
+# Página Júlia:
+
+https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/wiki/Caso-de-Teste-J%C3%BAlia
