@@ -540,3 +540,102 @@ As preferências devem permanecer salvas após reinício.
   O sistema retorna HTTP 422 e mantém o vínculo intacto, impedindo que o paciente fique sem responsável.
 
 ---
+
+---
+
+***Júlia Barros Ferraz***
+
+<img width="1593" height="394" alt="Tabela_Rastreabilidade (2)" src="https://github.com/user-attachments/assets/3ba91c95-262d-4b5c-b7e5-6dffc92b394e" />
+
+---
+## Testes de Aceite e Controle de Falhas
+---
+
+### Testes de Aceite
+
+---
+
+### T1 – Confirmação Intencional de Dose 
+ 
+*Requisito relacionado:* R1  
+*Descrição do teste:* Validar que o sistema registra apenas confirmações de dose originadas de clique intencional do usuário, ignorando toques acidentais, eventos fantasma ou comandos indevidos de acessibilidade.  
+*Resultado esperado:* Apenas cliques intencionais geram registro no histórico.
+
+---
+
+### T2 – Bloqueio de Registro Duplicado
+ 
+*Requisito relacionado:* R2  
+*Descrição do teste:* Tentar registrar a mesma dose para o mesmo horário mais de uma vez, incluindo cenários com usuários diferentes (paciente e cuidador) e após reinício do aplicativo.  
+*Resultado esperado:* O sistema rejeita o segundo registro com mensagem clara (ex.: "Dose já registrada para este horário").
+
+---
+
+### T3 – Exportação Completa de Relatório Semanal 
+ 
+*Requisito relacionado:* R3  
+*Descrição do teste:* Solicitar exportação do relatório semanal em PDF/CSV para um paciente com volume médio e extremo de medicações.  
+*Resultado esperado:* O arquivo é gerado sem timeout, sem truncamento de dados, e com formatação legível.
+
+---
+
+### T4 – Alerta para Medicamento Vencido 
+
+*Requisito relacionado:* R4  
+*Descrição do teste:* Tentar registrar administração de medicamento com data de validade vencida (1 dia, 30 dias).  
+*Resultado esperado:* O sistema emite alerta crítico e bloqueia o registro ou exige confirmação forçada.
+
+---
+
+### T5 – Alerta Preditivo de Bateria Fraca  
+
+*Requisito relacionado:* R5  
+*Descrição do teste:* Simular níveis críticos de bateria (10%, 5%, 1%) antes de horários de alarme programados.  
+*Resultado esperado:* O sistema emite alertas diferenciados conforme o nível e, após recarga, informa alarmes perdidos.
+
+---
+
+### Testes de Controle de Falhas
+
+---
+
+### TF1 – Falso Positivo no Registro de Dose 
+ 
+*Modo de falha controlado:* F1  
+*Descrição do teste:* Simular toques acidentais, sobreposição de elementos da interface e comandos de leitor de tela na tela de confirmação de dose.  
+*Resultado esperado:* Nenhum registro indevido é armazenado no histórico; apenas cliques intencionais são aceitos.
+
+---
+
+### TF2 – Duplicidade de Registro Permitida  
+
+*Modo de falha controlado:* F2  
+*Descrição do teste:* Tentar registrar duas vezes a mesma dose para o mesmo horário, inclusive com usuários diferentes e após reinício do app.  
+*Resultado esperado:* O sistema rejeita o segundo registro com código de erro HTTP 409 ou mensagem equivalente.
+
+---
+
+### TF3 – Relatório Semanal Incompleto ou Truncado
+ 
+*Modo de falha controlado:* F3  
+*Descrição do teste:* Gerar relatório semanal com volume extremo de dados (15 medicamentos/dia por 7 dias) e verificar integridade do arquivo exportado.  
+*Resultado esperado:* O relatório contém todos os registros, sem linhas cortadas ou dados ausentes.
+
+--- 
+
+### TF4 – Ausência de Alerta para Medicamento Vencido 
+
+*Modo de falha controlado:* F4  
+*Descrição do teste:* Tentar registrar administração de medicamento com validade vencida (ontem e há 30 dias).  
+*Resultado esperado:* O sistema exibe alerta crítico visível e impede o registro ou exige confirmação explícita.
+
+---
+
+### TF5 – Bateria Descarga sem Alerta Prévio
+  
+*Modo de falha controlado:* F5  
+*Descrição do teste:* Simular níveis de bateria decrescentes (20% → 10% → 5% → 1% → desligamento) e verificar alarmes e alertas.  
+*Resultado esperado:* Alertas prévios são emitidos a partir de 10%; após reinício, sistema informa quais alarmes foram perdidos.
+
+---
+
