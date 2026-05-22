@@ -71,6 +71,8 @@ if (jsonData.id) {
     console.log("ID do usuário salvo:", jsonData.id);
 }
 
+
+----------------------------------------------
 TESTES DE API 2 NO POSTMAN
 
 <img width="721" height="166" alt="{79F21823-6C02-4F1D-9EDB-EB0F39CFD013}" src="https://github.com/user-attachments/assets/5279b249-d5ae-4953-bfd0-905bd671d232" />
