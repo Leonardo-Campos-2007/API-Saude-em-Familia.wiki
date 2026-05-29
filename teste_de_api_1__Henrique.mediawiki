@@ -1,0 +1,270 @@
+
+<img width="769" height="623" alt="image" src="https://github.com/user-attachments/assets/d22864a2-406a-48e9-92d7-8243796a9693" />
+<img width="766" height="479" alt="image" src="https://github.com/user-attachments/assets/bfbe3560-566d-4076-a4b3-6fec5e979461" />
+<img width="763" height="466" alt="image" src="https://github.com/user-attachments/assets/43e0c346-f7da-4d0d-912f-a250fa91dd32" />
+<img width="763" height="449" alt="image" src="https://github.com/user-attachments/assets/63f93b61-e65c-4593-8e47-d7900cc24430" />
+<img width="682" height="499" alt="image" src="https://github.com/user-attachments/assets/de5f310b-cae0-4dc1-8400-7ad47f3218ca" />
+
+
+
+
+# TESTE NO POSTMAN — CADASTRO
+
+## URL
+
+```http
+POST http://localhost:8080/cadastro
+```
+
+## Headers
+
+| Key          | Value            |
+| ------------ | ---------------- |
+| Content-Type | application/json |
+
+---
+
+# CT01 — CADASTRO VÁLIDO
+
+## Body
+
+```json
+{
+  "email": "usuario@email.com",
+  "senha": "12345678",
+  "dataNascimento": "2000-05-10"
+}
+```
+
+## Tests
+
+```javascript
+pm.test("Status code deve ser 201", function () {
+    pm.response.to.have.status(201);
+});
+
+pm.test("Mensagem de sucesso", function () {
+
+    var json = pm.response.json();
+
+    pm.expect(json.mensagem)
+        .to.eql("Registrado com sucesso");
+});
+```
+
+---
+
+# CT02 — EMAIL INVÁLIDO
+
+## Body
+
+```json
+{
+  "email": "usuarioemail.com",
+  "senha": "12345678",
+  "dataNascimento": "2000-05-10"
+}
+```
+
+## Tests
+
+```javascript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem email inválido", function () {
+
+    var json = pm.response.json();
+
+    pm.expect(json.mensagem)
+        .to.eql("Email inválido");
+});
+```
+
+---
+
+# CT03 — SENHA INVÁLIDA
+
+## Body
+
+```json
+{
+  "email": "usuario@email.com",
+  "senha": "11111111",
+  "dataNascimento": "2000-05-10"
+}
+```
+
+## Tests
+
+```javascript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem senha inválida", function () {
+
+    var json = pm.response.json();
+
+    pm.expect(json.mensagem)
+        .to.eql("Senha inválida");
+});
+```
+
+---
+
+# CT04 — DATA INVÁLIDA
+
+## Body
+
+```json
+{
+  "email": "usuario@email.com",
+  "senha": "12345678",
+  "dataNascimento": "2026-15-40"
+}
+```
+
+## Tests
+
+```javascript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem data inválida", function () {
+
+    var json = pm.response.json();
+
+    pm.expect(json.mensagem)
+        .to.eql("Data de nascimento inválida");
+});
+```
+
+---
+
+# CT05 — IDADE INSUFICIENTE
+
+## Body
+
+```json
+{
+  "email": "usuario@email.com",
+  "senha": "12345678",
+  "dataNascimento": "2012-05-10"
+}
+```
+
+## Tests
+
+```javascript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem idade insuficiente", function () {
+
+    var json = pm.response.json();
+
+    pm.expect(json.mensagem)
+        .to.eql("Idade insuficiente");
+});
+```
+
+---
+
+# TESTE NO POSTMAN — LOGIN
+
+## URL
+
+```http
+POST http://localhost:8080/login
+```
+
+---
+
+# CT01 — LOGIN VÁLIDO
+
+## Body
+
+```json
+{
+  "email": "admin@email.com",
+  "senha": "123456"
+}
+```
+
+## Tests
+
+```javascript
+pm.test("Status code deve ser 200", function () {
+    pm.response.to.have.status(200);
+});
+
+pm.test("Mensagem login sucesso", function () {
+
+    var json = pm.response.json();
+
+    pm.expect(json.mensagem)
+        .to.eql("Login realizado com sucesso");
+});
+```
+
+---
+
+# CT02 — USUÁRIO NÃO ENCONTRADO
+
+## Body
+
+```json
+{
+  "email": "teste@email.com",
+  "senha": "123456"
+}
+```
+
+## Tests
+
+```javascript
+pm.test("Status code deve ser 404", function () {
+    pm.response.to.have.status(404);
+});
+
+pm.test("Usuário não encontrado", function () {
+
+    var json = pm.response.json();
+
+    pm.expect(json.mensagem)
+        .to.eql("Usuário não encontrado");
+});
+```
+
+---
+
+# CT03 — SENHA INCORRETA
+
+## Body
+
+```json
+{
+  "email": "admin@email.com",
+  "senha": "999999"
+}
+```
+
+## Tests
+
+```javascript
+pm.test("Status code deve ser 401", function () {
+    pm.response.to.have.status(401);
+});
+
+pm.test("Senha incorreta", function () {
+
+    var json = pm.response.json();
+
+    pm.expect(json.mensagem)
+        .to.eql("Senha incorreta");
+});
+```
