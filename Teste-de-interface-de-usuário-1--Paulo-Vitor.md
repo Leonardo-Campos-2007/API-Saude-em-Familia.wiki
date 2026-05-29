@@ -153,9 +153,6 @@ Resumo dos Resultados
 Total de testes	Aprovados	Reprovados
 8	0	8
 
---------------------------------------------------------
-
-
 
 
 
