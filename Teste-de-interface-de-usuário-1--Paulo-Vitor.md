@@ -144,7 +144,7 @@ report.html	Resumo executivo da execução    link:file:///C:/Users/paulo.rabelo
 log.html	Log detalhado da execução       link:file:///C:/Users/paulo.rabelo/Desktop/teste%20de%20tela%201/log.html
 
 
-output.xml	Resultado bruto da execução     link:file:file:///C:/Users/paulo.rabelo/Desktop/teste%20de%20tela%201/output.xml
+output.xml	Resultado bruto da execução     link:file:///C:/Users/paulo.rabelo/Desktop/teste%20de%20tela%201/output.xml
 
 
 Comando de execução utilizado
