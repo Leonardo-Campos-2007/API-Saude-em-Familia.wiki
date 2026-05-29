@@ -210,9 +210,9 @@ Os arquivos abaixo são gerados automaticamente pelo Robot Framework após a exe
 
 | Arquivo     | Descrição                               | Link              |
 | ----------- | --------------------------------------- | ----------------- |
-| report.html | Resumo executivo da execução dos testes | (file:///C:/Users/paulo.rabelo/Desktop/teste%20de%20tela%202/report.html) 
-| log.html    | Log detalhado da execução dos testes    | (file:///C:/Users/paulo.rabelo/Desktop/teste%20de%20tela%202/log.html)   
-| output.xml  | Resultado bruto da execução dos testes  | (file:///C:/Users/paulo.rabelo/Desktop/teste%20de%20tela%202/output.xml)
+| report.html | Resumo executivo da execução dos testes | file:///C:/Users/paulo.rabelo/Desktop/teste%20de%20tela%202/report.html
+| log.html    | Log detalhado da execução dos testes    | file:///C:/Users/paulo.rabelo/Desktop/teste%20de%20tela%202/log.html
+| output.xml  | Resultado bruto da execução dos testes  | file:///C:/Users/paulo.rabelo/Desktop/teste%20de%20tela%202/output.xml
 
 > Observação: Os arquivos devem ser enviados para o repositório do projeto juntamente com a suíte de testes.
 
