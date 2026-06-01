@@ -150,8 +150,8 @@ output.xml	Resultado bruto da execução     link:file:///C:/Users/paulo.rabelo/
 Comando de execução utilizado
 robot recuperarSenha.robot
 Resumo dos Resultados
-Total de testes	Aprovados	Reprovados
-8	0	8
+Total de testes	8  Aprovados  8	Reprovados  0
+
 
 
 
