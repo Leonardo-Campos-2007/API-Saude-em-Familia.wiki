@@ -230,7 +230,7 @@ robot web.robot
 
 | Total de testes | Aprovados | Reprovados |
 | --------------- | --------- | ---------- |
-| 4               | 0         | 4          |
+| 4               | 4         | 0          |
 
 ---
 
