@@ -111,12 +111,26 @@ pm.test("Mensagem de erro", function () {
 
 ### Evidência
 
-Inserir print da execução do Postman mostrando:
+**Figura 1 – Execução do endpoint POST /cadastroMedicamento utilizando um id_usuario inexistente.**
 
-- Request Body
-- Response Body
-- Status 500
-- Test Results aprovados
+A requisição foi enviada com o valor `id_usuario = 999999`, simulando um usuário não cadastrado no banco de dados. O sistema retornou status **500 Internal Server Error** e a mensagem **"Erro interno do servidor"**, conforme esperado para este cenário.
+
+<img width="1425" height="652" alt="Teste-cadastro-medicamento-erro" src="https://github.com/user-attachments/assets/a0e106ab-134d-41e5-818c-1c1e76c57880" />
+
+
+
+**Figura 2 – Resultado da execução dos testes automatizados no Postman.**
+
+Os testes validaram:
+
+- Status HTTP igual a 500;
+- Mensagem de erro retornada pela API.
+
+Todos os testes foram executados com sucesso, apresentando resultado **2/2 aprovados**.
+
+<img width="1420" height="646" alt="Teste-cadastro-medicamento-erro 1" src="https://github.com/user-attachments/assets/ab3c98bf-3e3d-442c-a9c0-77711cd9eec4" />
+
+
 
 ---
 
@@ -168,7 +182,7 @@ pm.test("Mensagem de sucesso", function () {
 ```json
 {
   "message": "Medicamento cadastrado com sucesso",
-  "id": 3,
+  "id": 8,
   "id_usuario": 1,
   "nome": "Paracetamol",
   "dosagem": "500mg",
@@ -183,12 +197,14 @@ pm.test("Mensagem de sucesso", function () {
 
 ### Evidência
 
-Inserir print da execução do Postman mostrando:
+Figura 1 – Execução do endpoint POST /cadastroMedicamento com dados válidos, retornando status 201 Created e mensagem de sucesso.
 
-- Request Body
-- Response Body
-- Status 201
-- Test Results aprovados
+<img width="1422" height="862" alt="Teste-cadastro-medicamentos-sucesso" src="https://github.com/user-attachments/assets/70ce4f6e-e1cb-4885-b0c6-c74a4e8cbede" />
+
+
+Figura 2 – Resultado da execução dos testes automatizados no Postman, com 2 testes aprovados.
+
+<img width="1427" height="771" alt="Teste-cadastro-medicamentos-sucesso 1" src="https://github.com/user-attachments/assets/78b48382-9180-4994-89c2-87cbc5539ccf" />
 
 ---
 
