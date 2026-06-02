@@ -197,12 +197,12 @@ pm.test("Mensagem de sucesso", function () {
 
 ### Evidência
 
-Figura 1 – Execução do endpoint POST /cadastroMedicamento com dados válidos, retornando status 201 Created e mensagem de sucesso.
+**Figura 1 – Execução do endpoint POST /cadastroMedicamento com dados válidos, retornando status 201 Created e mensagem de sucesso.
 
 <img width="1422" height="862" alt="Teste-cadastro-medicamentos-sucesso" src="https://github.com/user-attachments/assets/70ce4f6e-e1cb-4885-b0c6-c74a4e8cbede" />
 
 
-Figura 2 – Resultado da execução dos testes automatizados no Postman, com 2 testes aprovados.
+**Figura 2 – Resultado da execução dos testes automatizados no Postman, com 2 testes aprovados.
 
 <img width="1427" height="771" alt="Teste-cadastro-medicamentos-sucesso 1" src="https://github.com/user-attachments/assets/78b48382-9180-4994-89c2-87cbc5539ccf" />
 
