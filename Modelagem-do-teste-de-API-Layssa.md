@@ -378,7 +378,7 @@ Todos os testes foram aprovados, apresentando resultado **2/2 aprovados**.
 
 | Total de testes | Aprovados | Reprovados |
 |----------|----------|----------|
-| 2 | 2 | 0 |
+| 1 | 1 | 0 |
 
 ---
 
