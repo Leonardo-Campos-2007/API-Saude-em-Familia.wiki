@@ -149,7 +149,7 @@ O teste automatizado executado utilizando Robot Framework e SeleniumLibrary apre
 
 ## Interface
 
-<img width="1905" height="965" alt="Captura de tela 2026-06-03 152324" src="https://github.com/user-attachments/assets/cc088577-1ee2-4d7f-8b3b-f9a3d1874ff3" />
+<img width="1918" height="972" alt="Captura de tela 2026-06-03 153752" src="https://github.com/user-attachments/assets/8ebe762d-6b8f-4065-96ea-81e2d3b54c76" />
 
 ---
 
