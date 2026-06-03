@@ -226,3 +226,162 @@ Foram validados dois cenários:
 2. Cadastro de medicamento para usuário válido.
 
 Em ambos os casos os resultados obtidos corresponderam aos resultados esperados, não sendo identificadas divergências durante a execução dos testes.
+
+
+# Relatório de Execução de Testes — API de Registro de Administração
+
+## Endpoint
+
+POST /registrarAdministracao
+
+---
+
+## Documentação do Endpoint
+
+### Descrição
+
+Responsável por registrar a administração de medicamentos por usuários ou cuidadores.
+
+### Base URL
+
+```text
+http://localhost:3000/registrarAdministracao
+```
+
+### Request Body
+
+```json
+{
+  "id_medicamento": 8,
+  "id_usuario": 1,
+  "data_referencia": "2026-06-03",
+  "status": "tomada",
+  "cuidador": "Layssa"
+}
+```
+
+### Respostas
+
+| Status | Descrição | Body |
+|----------|----------|----------|
+| 201 Created | Administração registrada com sucesso | `{ "message": "Administração registrada com sucesso" }` |
+| 500 Internal Server Error | Erro interno do servidor | `{ "error": "Erro interno do servidor" }` |
+
+---
+
+## Partições de Equivalência
+
+| Partição | Descrição | Dados de Entrada | Resultado Esperado |
+|----------|----------|----------|----------|
+| P1 | Administração válida | id_medicamento e id_usuario existentes no banco | 201 Created — Administração registrada com sucesso |
+| P2 | Dados inválidos | id_medicamento inexistente ou erro de integridade referencial | 500 Internal Server Error |
+
+---
+
+## Ambiente de Testes
+
+| Campo | Valor |
+|----------|----------|
+| Ferramenta | Postman |
+| Ambiente | Local (localhost) |
+| Base URL | http://localhost:3000/registrarAdministracao |
+| Data de execução | 03/06/2026 |
+
+---
+
+## Casos de Teste
+
+### CT01 — Registrar administração válida
+
+#### Objetivo
+
+Garantir que o sistema registre corretamente uma administração de medicamento quando o usuário e o medicamento existirem no banco de dados.
+
+#### Request Body
+
+```json
+{
+  "id_medicamento": 8,
+  "id_usuario": 1,
+  "data_referencia": "2026-06-03",
+  "status": "tomada",
+  "cuidador": "Layssa"
+}
+```
+
+#### Script de teste (Postman)
+
+```javascript
+pm.test("Status code deve ser 201", function () {
+    pm.response.to.have.status(201);
+});
+
+pm.test("Administração registrada com sucesso", function () {
+    var json = pm.response.json();
+    pm.expect(json.message).to.eql("Administração registrada com sucesso");
+});
+```
+
+### Resultado
+
+| Item | Valor |
+|----------|----------|
+| Resultado esperado | 201 Created |
+| Resultado obtido | 201 Created |
+| Status | ✅ Aprovado |
+
+### Response Body
+
+```json
+{
+  "message": "Administração registrada com sucesso",
+  "id_administracao": 5,
+  "id_medicamento": 8,
+  "id_usuario": 1,
+  "data_referencia": "2026-06-03",
+  "status": "tomada",
+  "cuidador": "Layssa",
+  "observacao": ""
+}
+```
+
+---
+
+## Evidência
+
+### Figura 1 – Execução do endpoint POST /registrarAdministracao com dados válidos
+
+A requisição foi enviada com um medicamento e um usuário válidos.
+
+O sistema registrou a administração com sucesso, retornando o status **201 Created** e a mensagem **"Administração registrada com sucesso"**.
+
+<img width="1423" height="817" alt="Teste-registrar-administracao-sucesso" src="https://github.com/user-attachments/assets/b99a822d-49e7-4f67-83a8-2c5cc49044ad" />
+
+
+---
+
+### Figura 2 – Resultado da execução dos testes automatizados no Postman
+
+Os testes validaram:
+
+- Status HTTP igual a 201;
+- Mensagem "Administração registrada com sucesso".
+
+Todos os testes foram aprovados, apresentando resultado **2/2 aprovados**.
+
+<img width="1422" height="696" alt="Teste-registrar-administracao-sucesso1" src="https://github.com/user-attachments/assets/cbbf5cc8-06ff-4444-970b-b692ce959128" />
+
+
+---
+
+## Resumo dos Resultados
+
+| Total de testes | Aprovados | Reprovados |
+|----------|----------|----------|
+| 2 | 2 | 0 |
+
+---
+
+## Conclusão
+
+Os testes executados apresentaram conformidade com o comportamento esperado do endpoint POST /registrarAdministracao. Foi validado o cenário de registro de administração utilizando dados válidos, garantindo que o sistema persistisse corretamente as informações e retornasse a resposta esperada, o resultado obtido correspondeu ao resultado esperado, não sendo identificadas divergências durante a execução dos testes.
