@@ -123,11 +123,11 @@ A figura apresenta a execução da suíte automatizada utilizando Robot Framewor
 
 Os arquivos abaixo foram gerados automaticamente pelo Robot Framework após a execução da suíte de testes.
 
-| Arquivo | Descrição |
-|----------|------------|
-| report.html | Resumo executivo da execução dos testes |
-| log.html | Log detalhado da execução dos testes |
-| output.xml | Resultado bruto da execução dos testes |
+| Arquivo | Descrição | Links |
+|----------|------------|----------|
+| report.html | Resumo executivo da execução dos testes | https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/blob/main/Testes%20Layssa/CT01/report.html | 
+| log.html | Log detalhado da execução dos testes | https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/blob/main/Testes%20Layssa/CT01/log.html   |
+| output.xml | Resultado bruto da execução dos testes | https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/blob/main/Testes%20Layssa/CT01/output.xml |
 
 ---
 
@@ -253,11 +253,11 @@ A figura apresenta a execução do teste automatizado de validação do campo ob
 
 Os arquivos abaixo foram gerados automaticamente pelo Robot Framework após a execução da suíte de testes.
 
-| Arquivo | Descrição |
-|----------|------------|
-| report.html | Resumo executivo da execução dos testes |
-| log.html | Log detalhado da execução dos testes |
-| output.xml | Resultado bruto da execução dos testes |
+| Arquivo | Descrição | Links |
+|----------|------------|----------|
+| report.html | Resumo executivo da execução dos testes | https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/blob/main/Testes%20Layssa/CT02/report.html |
+| log.html | Log detalhado da execução dos testes | https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/blob/main/Testes%20Layssa/CT02/log.html    |
+| output.xml | Resultado bruto da execução dos testes | https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/blob/main/Testes%20Layssa/CT02/output.xml |
 
 ---
 
