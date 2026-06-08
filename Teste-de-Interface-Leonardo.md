@@ -94,7 +94,22 @@ markdown# Relatório de Conclusão — Testes de Cadastro
 | URL              | http://localhost:3000/cadastro.html|
 | Data de execução | 07/06/26                           |
 
+## Resultado dos Testes
+
+| CT   | Regra              | Resultado Esperado | Resultado Obtido | Status       |
+|------|--------------------|--------------------|------------------|--------------|
+| CT01 | MEDICAMENTO EXISTE | APARECE            | NÃO APARECE      | ❌ REPROVADO |
+| CT02 | MEDICAMENTO EXISTE | NÃO APARECE        | APARECE          | ❌ REPROVADO |
+
 ---
+
+## Conclusão
+
+Ambos os casos de teste foram **reprovados**. A página não apresentou o comportamento esperado em nenhum dos cenários validados.
+
+
+
+
 
 
 
