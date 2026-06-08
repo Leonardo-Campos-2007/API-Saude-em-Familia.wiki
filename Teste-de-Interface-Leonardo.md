@@ -96,49 +96,6 @@ markdown# Relatório de Conclusão — Testes de Cadastro
 
 ---
 
-## Tabela de Decisão
 
-| Regra            | CT01   | CT02    |
-|------------------|--------|---------|
-| Campo Preenchido | Aceito | Barrado |
-
----
-
-## Casos de Teste Derivados da Tabela de Decisão
-
-### CT01 — Dados preenchidos corretamente
-- Todos os campos completos
-
-**Resultado esperado:**
-- Cadastro aprovado
-
-### CT02 — Campo vazio
-- 1 ou mais campos vazios
-
-**Resultado esperado:**
-- Cadastro recusado
-
----
-
-## Resultado dos Testes
-
-| CT   | Descrição                              | Resultado Esperado | Resultado Obtido        | Status       |
-|------|----------------------------------------|--------------------|-------------------------|--------------|
-| CT01 | Cadastro com todos os campos preenchidos | Cadastro aprovado  | Formulário não avançou  | ❌ REPROVADO |
-| CT02 | Cadastro com campos vazios              | Cadastro recusado  | Botão não foi desabilitado | ❌ REPROVADO |
-
----
-
-## Consolidado
-
-| Total de Testes | Aprovados | Reprovados | Taxa de Sucesso |
-|-----------------|-----------|------------|-----------------|
-| 2               | 0         | 2          | 0%              |
-
----
-
-## Conclusão
-
-Ambos os casos de teste executados foram **reprovados**. A tela de cadastro não apresentou o comportamento esperado em nenhum dos cenários validados.
 
 
