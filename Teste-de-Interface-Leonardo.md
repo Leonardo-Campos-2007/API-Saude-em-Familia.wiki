@@ -3,14 +3,15 @@
 
 
 <html>
+
 <body>
+
 <!--StartFragment-->
 REGRA | CT01 | CT02
--- | -- | --
-MEDICAMENTO EXISTE | APARECE | NÃO APARECE
-  |   |  
+-- | -- | -- MEDICAMENTO EXISTE | APARECE | NÃO APARECE|   |  
 
 
 <!-- notionvc: b11fce05-384d-41fc-832a-5f9c02ce7834 --><!--EndFragment-->
+
 </body>
 </html>
