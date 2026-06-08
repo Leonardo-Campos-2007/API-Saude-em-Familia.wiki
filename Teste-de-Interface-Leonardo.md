@@ -82,17 +82,7 @@ Ambos os casos de teste executados nesta sessão foram **reprovados**. A página
 | URL               | http://localhost:3000/register.html   |
 | Data de execução  | 07/06/26                                 |
 
-markdown# Relatório de Conclusão — Testes de Cadastro
-
-## Informações Gerais
-
-| Ferramenta       | Robot Framework                    |
-|------------------|------------------------------------|
-| Biblioteca       | SeleniumLibrary                    |
-| Navegador        | Chrome                             |
-| Ambiente         | localhost                          |
-| URL              | http://localhost:3000/cadastro.html|
-| Data de execução | 07/06/26                           |
+LINK DOS ARQUIVOS: 
 
 ## Resultado dos Testes
 
