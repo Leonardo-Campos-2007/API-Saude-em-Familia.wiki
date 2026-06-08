@@ -36,3 +36,5 @@
 |-------|--------------------|--------------------|------------------|--------------|
 | CT01  | MEDICAMENTO EXISTE | APARECE            | NÃO APARECE      | ❌ REPROVADO |
 | CT02  | MEDICAMENTO EXISTE | NÃO APARECE        | APARECE          | ❌ REPROVADO |
+
+ARQUIVOS : https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/tree/main/Testes-Leonardo
