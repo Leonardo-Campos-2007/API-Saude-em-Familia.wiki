@@ -43,6 +43,8 @@ ARQUIVOS : https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/tree/mai
 
 Ambos os casos de teste executados nesta sessão foram **reprovados**. A página `calendario.html` não apresentou o comportamento esperado em nenhum dos cenários validados.
 
-TELA DE CADASTRO
-Interface
+# TELA DE CADASTRO
+
+### Interface
+
 <img width="761" height="698" alt="{CCF96203-AA37-4CE9-858F-C32FF67CA5D5}" src="https://github.com/user-attachments/assets/1fe22a05-6dfe-48cc-a8f2-d5df97ce732c" />
