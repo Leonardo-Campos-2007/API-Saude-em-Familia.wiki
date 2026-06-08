@@ -82,7 +82,7 @@ Ambos os casos de teste executados nesta sessão foram **reprovados**. A página
 | URL               | http://localhost:3000/register.html   |
 | Data de execução  | 07/06/26                                 |
 
-LINK DOS ARQUIVOS: 
+LINK DOS ARQUIVOS: https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/tree/main/Testes-Leonardo/Teste2
 
 ## Resultado dos Testes
 
