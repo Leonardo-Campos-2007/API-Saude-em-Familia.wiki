@@ -19,3 +19,17 @@
 * Botão registrar não aparece
 
 ## Resultado dos testes
+
+| Ferramenta  | Robot Framework |
+
+| --- | --- |
+
+| Biblioteca | SeleniumLibrary |
+
+| Navegador | Chrome |
+
+| Ambiente | localhost |
+
+| URL | http://localhost:3000/calendario.html |
+
+| Data de execução | 07/06/26 |
