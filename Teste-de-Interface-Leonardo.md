@@ -38,3 +38,7 @@
 | CT02  | MEDICAMENTO EXISTE | NÃO APARECE        | APARECE          | ❌ REPROVADO |
 
 ARQUIVOS : https://github.com/Leonardo-Campos-2007/API-Saude-em-Familia/tree/main/Testes-Leonardo
+
+## Conclusão
+
+Ambos os casos de teste executados nesta sessão foram **reprovados**. A página `calendario.html` não apresentou o comportamento esperado em nenhum dos cenários validados.
