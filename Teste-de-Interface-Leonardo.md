@@ -31,3 +31,8 @@
 | Ambiente          | localhost                                |
 | URL               | http://localhost:3000/calendario.html    |
 | Data de execução  | 07/06/26                                 |
+
+| CT    | REGRA              | RESULTADO ESPERADO | RESULTADO OBTIDO | STATUS       |
+|-------|--------------------|--------------------|------------------|--------------|
+| CT01  | MEDICAMENTO EXISTE | APARECE            | NÃO APARECE      | ❌ REPROVADO |
+| CT02  | MEDICAMENTO EXISTE | NÃO APARECE        | APARECE          | ❌ REPROVADO |
