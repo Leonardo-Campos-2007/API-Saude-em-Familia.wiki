@@ -49,12 +49,9 @@ Ambos os casos de teste executados nesta sessão foram **reprovados**. A página
 
 <img width="761" height="698" alt="{CCF96203-AA37-4CE9-858F-C32FF67CA5D5}" src="https://github.com/user-attachments/assets/1fe22a05-6dfe-48cc-a8f2-d5df97ce732c" />
 
-| CT    | CASO DE TESTE                        | PRÉ-CONDIÇÃO         | DADOS DE ENTRADA                                      | RESULTADO ESPERADO                        |
-|-------|--------------------------------------|----------------------|-------------------------------------------------------|-------------------------------------------|
-| CT01  | Cadastro com dados válidos           | Página de cadastro aberta | Nome: João Silva / Email: joao@email.com / Senha: 123456 | Cadastro realizado com sucesso        |
-| CT02  | Cadastro com nome em branco          | Página de cadastro aberta | Nome: (vazio) / Email: joao@email.com / Senha: 123456    | Mensagem de erro: campo obrigatório   |
-| CT03  | Cadastro com email em branco         | Página de cadastro aberta | Nome: João Silva / Email: (vazio) / Senha: 123456        | Mensagem de erro: campo obrigatório   |
-| CT04  | Cadastro com senha em branco         | Página de cadastro aberta | Nome: João Silva / Email: joao@email.com / Senha: (vazio) | Mensagem de erro: campo obrigatório  |
-| CT05  | Cadastro com email inválido          | Página de cadastro aberta | Nome: João Silva / Email: joaoSEMarroba / Senha: 123456  | Mensagem de erro: email inválido      |
-| CT06  | Todos os campos em branco            | Página de cadastro aberta | Nome: (vazio) / Email: (vazio) / Senha: (vazio)          | Mensagem de erro em todos os campos   |
-| CT07  | Link "Voltar para login" funciona    | Página de cadastro aberta | Clicar no link                                           | Redireciona para a página de login    |
+| REGRA                  | CT01        | CT02           |
+|------------------------|-------------|----------------|
+| NOME PREENCHIDO        | SIM         | NÃO            |
+| EMAIL PREENCHIDO       | SIM         | NÃO            |
+| SENHA PREENCHIDA       | SIM         | NÃO            |
+| BOTÃO CADASTRAR CLICÁVEL | APARECE   | NÃO APARECE    |
