@@ -49,3 +49,28 @@ Ambos os casos de teste executados nesta sessão foram **reprovados**. A página
 
 <img width="761" height="698" alt="{CCF96203-AA37-4CE9-858F-C32FF67CA5D5}" src="https://github.com/user-attachments/assets/1fe22a05-6dfe-48cc-a8f2-d5df97ce732c" />
 
+
+## Tabela de Decisão
+
+| Regra            | CT01   | CT02    |
+|------------------|--------|---------|
+| Campo Preenchido | Aceito | Barrado |
+
+---
+
+## Casos de Teste Derivados da Tabela de Decisão
+
+### CT01 — Dados preenchidos corretamente
+- Todos os campos completos
+
+**Resultado esperado:**
+- Cadastro aprovado
+
+---
+
+### CT02 — Campo vazio
+- 1 ou mais campos vazios
+
+**Resultado esperado:**
+- Cadastro recusado
+
