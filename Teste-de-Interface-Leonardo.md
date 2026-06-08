@@ -74,3 +74,11 @@ Ambos os casos de teste executados nesta sessão foram **reprovados**. A página
 **Resultado esperado:**
 - Cadastro recusado
 
+| Ferramenta        | Robot Framework                          |
+|-------------------|------------------------------------------|
+| Biblioteca        | SeleniumLibrary                          |
+| Navegador         | Chrome                                   |
+| Ambiente          | localhost                                |
+| URL               | http://localhost:3000/register.html   |
+| Data de execução  | 07/06/26                                 |
+
