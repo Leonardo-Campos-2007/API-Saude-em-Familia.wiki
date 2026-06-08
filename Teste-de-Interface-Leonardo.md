@@ -5,3 +5,10 @@
 | REGRA              | CT01     | CT02         |
 |--------------------|----------|--------------|
 | MEDICAMENTO EXISTE | APARECE  | NÃO APARECE  |
+
+
+## Casos de Teste Derivados da Tabela de Decisão
+### CT01 — Medicamento resgistrado
+* Se tabela prenxida = true
+### Resulatado esperado:
+* Botão registrar aparece
