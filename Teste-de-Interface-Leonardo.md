@@ -12,3 +12,8 @@
 * Se tabela prenchida = true
 ### Resulatado esperado:
 * Botão registrar aparece
+
+### CT02 — Medicamento não resgistrado
+* Se tabela prenchida = false
+### Resulatado esperado:
+* Botão registrar não aparece
