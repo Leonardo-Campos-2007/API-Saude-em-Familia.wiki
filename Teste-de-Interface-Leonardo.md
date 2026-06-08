@@ -45,6 +45,9 @@ Ambos os casos de teste executados nesta sessão foram **reprovados**. A página
 
 # TELA DE CADASTRO
 
+<img width="1109" height="881" alt="{4AFB4988-81F3-4D7F-B008-6E02550ECC91}" src="https://github.com/user-attachments/assets/28bd5bfd-8252-4dfc-a0db-c0a3479dc9a7" />
+
+
 ### Interface
 
 <img width="761" height="698" alt="{CCF96203-AA37-4CE9-858F-C32FF67CA5D5}" src="https://github.com/user-attachments/assets/1fe22a05-6dfe-48cc-a8f2-d5df97ce732c" />
