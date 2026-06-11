@@ -1,5 +1,5 @@
 ***
-# Documentação da API — Cadastro de Medicamento
+# Documentação da Modelagem do Teste da API — Cadastro de Medicamento
 ***
 ## Endpoint:
 ### POST /cadastroMedicamento
