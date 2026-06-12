@@ -1,6 +1,7 @@
 <html>
 <body>
-
+<!--StartFragment--><html><head></head><body><h1>Apresentação — Saúde em Família</h1>
+<p>Este documento reúne, de forma resumida, os principais elementos do projeto <strong>Saúde em Família</strong>, seguindo o roteiro de apresentação definido pela equipe. Cada seção apresenta apenas o conteúdo selecionado como exemplo representativo.</p>
 <hr>
 <h2>🎯 Objetivo Geral</h2>
 <p>Implementar uma solução tecnológica — o sistema <strong>Saúde em Família</strong> — com a finalidade de <strong>organizar, gerenciar, monitorar e compartilhar</strong> as informações relacionadas à administração de medicamentos entre os responsáveis pelo cuidado do paciente, promovendo maior organização e eficiência no tratamento.</p>
