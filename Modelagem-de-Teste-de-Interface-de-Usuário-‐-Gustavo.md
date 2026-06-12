@@ -4,15 +4,6 @@
 
 ---
 
-## Técnica: Análise de Valor Limite
-
----
-
-## Tela testada:
-### Login — Saúde em Família
-
----
-
 ## Campos analisados:
 
 | Campo | Tipo | Restrição |
